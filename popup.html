@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" class="i18n-loading">
 <head>
   <meta charset="utf-8">
   <style>
@@ -19,7 +19,7 @@
     }
 
     body {
-      width: 350px;
+      width: 380px;
       margin: 0;
       padding: 16px;
       font-family: var(--ui-font, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
@@ -67,6 +67,44 @@
       transition: all 0.15s;
     }
 
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Windows не рисует флаги-эмодзи, показывает вместо них две буквы. Шрифт-замена содержит только флаги
+       (по unicode-range), остальные символы берутся из обычных шрифтов. Если шрифт не загрузился
+       (нет интернета), флаги показываются буквами, как раньше. */
+    @font-face {
+      font-family: "Twemoji Country Flags";
+      unicode-range: U+1F1E6-1F1FF, U+1F3F4, U+E0062-E0063, U+E0065, U+E0067, U+E006C, U+E006E, U+E0073-E0074, U+E0077, U+E007F;
+      src: url('https://cdn.jsdelivr.net/npm/country-flag-emoji-polyfill@0.1/dist/TwemojiCountryFlags.woff2') format('woff2');
+      font-display: swap;
+    }
+
+    .lang-btn {
+      font-family: "Twemoji Country Flags", "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      height: 26px;
+      min-width: 26px;
+      padding: 0 6px;
+      border-radius: 13px;
+      font-size: 15px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--accent);
+    }
+
     .info-btn:hover {
       background: var(--accent);
       color: #fff;
@@ -84,12 +122,13 @@
     }
 
     .tab-btn {
-      flex: 1;
-      padding: 6px 4px;
+      flex: 1 1 auto;
+      white-space: nowrap;
+      padding: 6px 6px;
       border: none;
       background: transparent;
       color: var(--text-muted);
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 500;
       border-radius: 6px;
       cursor: pointer;
@@ -230,6 +269,7 @@
 
     .key-input {
       width: 120px !important;
+      unicode-bidi: plaintext; /* «Ctrl + F» остаётся слева направо, а «Не задано» на арабском читается справа налево */
       text-align: center;
       font-weight: bold;
       font-size: 11px;
@@ -239,6 +279,76 @@
     .key-input.recording {
       border-color: var(--accent) !important;
       background: rgba(59, 130, 246, 0.15) !important;
+    }
+
+    /* Бинд убран: в поле написано "Не задано" */
+    .key-input.unset {
+      color: var(--text-muted);
+      font-weight: normal;
+      font-style: italic;
+    }
+
+    /* Блок громкости: слева основная кнопка, справа «громче» сверху и «тише» снизу */
+    .vol-group {
+      background: var(--card-bg);
+      padding: 8px 10px 10px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .vol-group-title {
+      font-size: 12px;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .vol-group-grid {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      grid-template-rows: auto auto;
+      column-gap: 6px;
+      row-gap: 8px;
+      align-items: end;
+    }
+
+    .vol-cell {
+      min-width: 0;
+    }
+
+    .vol-main {
+      grid-column: 1;
+      grid-row: 1 / span 2;
+      align-self: center;
+    }
+
+    .vol-plus {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+      align-self: center;
+      color: var(--text-muted);
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .vol-up {
+      grid-column: 3;
+      grid-row: 1;
+    }
+
+    .vol-down {
+      grid-column: 3;
+      grid-row: 2;
+    }
+
+    .vol-label {
+      margin-bottom: 3px;
+      font-size: 10px;
+      color: var(--text-muted);
+    }
+
+    .vol-cell .key-input {
+      width: 100% !important;
     }
 
     .key-number {
@@ -327,7 +437,7 @@
     .custom-binds-list {
       max-height: 140px;
       overflow-y: auto;
-      padding-right: 4px;
+      padding-inline-end: 4px;
     }
 
     .custom-bind-item {
@@ -388,7 +498,7 @@
       max-height: 220px;
       overflow-y: auto;
       margin-top: 10px;
-      padding-right: 2px;
+      padding-inline-end: 2px;
     }
 
     .domain-card {
@@ -496,8 +606,223 @@
     }
 
     .modal-box ul {
-      padding-left: 18px;
+      padding-inline-start: 18px;
       margin: 8px 0;
+    }
+
+    /* ===== Выбор языка ===== */
+    .lang-box {
+      width: 100%;
+      max-height: 86vh;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-sizing: border-box;
+    }
+
+    .lang-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .lang-head h3 {
+      flex: 1;
+      margin: 0;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .lang-icon-btn {
+      background: var(--input-bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 26px;
+      height: 26px;
+      padding: 0;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      flex: 0 0 auto;
+    }
+
+    .lang-icon-btn:hover {
+      border-color: var(--accent);
+    }
+
+    #langSearch {
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .lang-hint {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .lang-list {
+      overflow-y: auto;
+      min-height: 60px;
+      max-height: 300px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .lang-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 8px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--input-bg);
+      color: var(--text);
+      font-size: 13px;
+      cursor: pointer;
+      text-align: start;
+      width: 100%;
+      box-sizing: border-box;
+      font-family: inherit;
+    }
+
+    .lang-item:hover {
+      border-color: var(--accent);
+    }
+
+    .lang-item.current {
+      border-color: var(--accent);
+      background: rgba(59, 130, 246, 0.15);
+    }
+
+    .lang-item input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      padding: 0;
+      margin: 0;
+      flex: 0 0 auto;
+      cursor: pointer;
+    }
+
+    .lang-item input[type="checkbox"]:disabled {
+      cursor: not-allowed;
+    }
+
+    .lang-flag {
+      font-size: 20px;
+      line-height: 1;
+      flex: 0 0 auto;
+      font-family: "Twemoji Country Flags", "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+    }
+
+    .lang-text {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .lang-name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-weight: 600;
+    }
+
+    .lang-sub {
+      font-size: 10px;
+      color: var(--text-muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .lang-check {
+      color: var(--accent);
+      font-weight: bold;
+      flex: 0 0 auto;
+    }
+
+    .lang-show-btn {
+      flex: 0 1 auto;
+      max-width: 48%;
+      padding: 4px 8px;
+      font-size: 10px;
+      line-height: 1.25;
+      color: var(--text);
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .lang-show-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .lang-empty {
+      padding: 16px 8px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 12px;
+    }
+
+    .lang-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .lang-actions button {
+      flex: 1 1 auto;
+      padding: 8px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--input-bg);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .lang-actions button:hover {
+      border-color: var(--accent);
+    }
+
+    .lang-actions button.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .lang-actions button.primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .lang-actions button.danger {
+      background: var(--danger);
+      border-color: var(--danger);
+      color: #fff;
+    }
+
+    .lang-box [hidden] {
+      display: none !important;
+    }
+
+    .lang-confirm {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 6px 0;
+    }
+
+    .lang-confirm p {
+      margin: 0;
+      font-size: 12px;
     }
 
     .modal-close-btn {
@@ -511,134 +836,436 @@
       border-radius: 6px;
       cursor: pointer;
     }
+
+    /* ===== Фильтры видео ===== */
+    .filter-preview-wrap {
+      height: 54px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+      background: #000;
+    }
+
+    .filter-preview {
+      width: 100%;
+      height: 100%;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0) 45%, rgba(0, 0, 0, 0.75) 100%),
+        linear-gradient(90deg, #e53935, #fdd835, #43a047, #00acc1, #1e88e5, #8e24aa);
+    }
+
+    .filter-row {
+      margin-bottom: 10px;
+    }
+
+    .filter-row-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+
+    .filter-row-head label {
+      margin: 0;
+      flex: 1;
+    }
+
+    .filter-row-body {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Ползунки всегда слева направо: больше значение — правее, и в зеркальном интерфейсе тоже */
+    input[type="range"] {
+      direction: ltr;
+    }
+
+    .filter-row-body input[type="range"] {
+      flex: 1;
+      width: auto;
+      padding: 0;
+    }
+
+    input.filter-num {
+      width: 66px;
+      flex: 0 0 auto;
+      padding: 4px 6px;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    button.filter-reset {
+      flex: 0 0 auto;
+      width: 26px;
+      height: 26px;
+      padding: 0;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+      line-height: 1;
+    }
+
+    button.filter-reset:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .filter-hue-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .filter-hue-row input[type="color"] {
+      width: 56px;
+      flex: 0 0 auto;
+    }
+
+    .filter-add-site {
+      display: flex;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .filter-add-site input {
+      flex: 1;
+    }
+
+    .filter-add-site .mini-btn {
+      flex: 0 0 auto;
+    }
+
+    .tpl-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .tpl-tile {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      padding: 8px 4px 6px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      cursor: pointer;
+      user-select: none;
+      min-width: 0;
+    }
+
+    .tpl-tile:hover {
+      border-color: var(--accent);
+    }
+
+    .tpl-tile.dragging {
+      opacity: 0.4;
+    }
+
+    .tpl-tile.drag-over {
+      border-color: var(--accent);
+      background: rgba(59, 130, 246, 0.15);
+    }
+
+    .tpl-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      background: var(--input-bg);
+      overflow: hidden;
+    }
+
+    .tpl-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+
+    .tpl-name {
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-size: 10px;
+      color: var(--text);
+    }
+
+    button.tpl-edit {
+      position: absolute;
+      top: 2px;
+      inset-inline-end: 2px;
+      width: 18px;
+      height: 18px;
+      padding: 0;
+      font-size: 11px;
+      line-height: 16px;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.6);
+      border: none;
+      color: #fff;
+      border-radius: 4px;
+      cursor: pointer;
+      opacity: 0;
+      transition: opacity 0.15s;
+    }
+
+    .tpl-tile:hover button.tpl-edit {
+      opacity: 1;
+    }
+
+    /* Пока язык загружается, окно скрыто, чтобы не мигал русский текст. Запасной вариант: само покажется через 1,5 с */
+    html.i18n-loading body {
+      visibility: hidden;
+      animation: i18nShow 0s 1.5s forwards;
+    }
+
+    @keyframes i18nShow {
+      to { visibility: visible; }
+    }
   </style>
 </head>
 <body>
   <div class="header-bar">
     <h2>Overclock</h2>
-    <button id="infoBtn" class="info-btn" title="Справка по функциям">i</button>
+    <div class="header-actions">
+      <button id="langBtn" class="lang-btn" type="button" title="Язык" data-i18n-title="language.title">🌐</button>
+      <button id="infoBtn" class="info-btn" title="Справка по функциям" data-i18n-title="header.help">i</button>
+    </div>
   </div>
 
   <div class="tabs">
-    <button class="tab-btn active" data-tab="general">Основные</button>
-    <button class="tab-btn" data-tab="hotkeys">Клавиши</button>
-    <button class="tab-btn" data-tab="design">Вид</button>
-    <button class="tab-btn" data-tab="blacklist">Черный список</button>
+    <button class="tab-btn active" data-tab="general" data-i18n="tab.general">Основные</button>
+    <button class="tab-btn" data-tab="hotkeys" data-i18n="tab.hotkeys">Клавиши</button>
+    <button class="tab-btn" data-tab="design" data-i18n="tab.design">Вид</button>
+    <button class="tab-btn" data-tab="filters" data-i18n="tab.filters">Фильтры</button>
+    <button class="tab-btn" data-tab="blacklist" data-i18n="tab.blacklist">Черный список</button>
   </div>
 
   <!-- Вкладка Основные -->
   <div id="tab-general" class="tab-content active">
     <div class="set-speed-box">
-      <label for="directSetSpeed">Установить текущую скорость:</label>
+      <label for="directSetSpeed" data-i18n="general.set_speed">Установить текущую скорость:</label>
       <div style="display: flex; gap: 6px;">
         <input type="number" id="directSetSpeed" step="0.1" min="0.1" max="16" placeholder="1.0">
-        <button id="applyCurrentSpeedBtn" style="width: 70px; background: var(--accent); border: none; border-radius: 6px; color: white; cursor: pointer; font-weight: 600;">ОК</button>
+        <button id="applyCurrentSpeedBtn" style="width: 70px; background: var(--accent); border: none; border-radius: 6px; color: white; cursor: pointer; font-weight: 600;" data-i18n="general.ok">ОК</button>
       </div>
     </div>
 
     <div class="set-speed-box">
       <div class="label-with-value">
-        <label for="volumeBoost">Усиление громкости:</label>
+        <label for="volumeBoost" data-i18n="general.volume_boost">Усиление громкости:</label>
         <span id="volumeBoostValue" class="value-text">100%</span>
       </div>
       <input type="range" id="volumeBoost" min="100" max="300" step="5" value="100" disabled>
-      <div id="volumeHint" class="hint">Ищу видео на странице…</div>
+      <div id="volumeHint" class="hint" data-i18n="common.searching">Ищу видео на странице…</div>
+    </div>
+
+    <div class="set-speed-box">
+      <label class="checkbox-field" style="margin-bottom: 0;">
+        <input type="checkbox" id="reversePlay" disabled>
+        <span data-i18n="general.reverse_label">Играть видео назад (реверс)</span>
+      </label>
+      <div id="reverseHint" class="hint" data-i18n="common.searching">Ищу видео на странице…</div>
+    </div>
+
+    <div class="set-speed-box">
+      <button id="loopPanelBtn" class="mini-btn" style="width: 100%;" data-i18n="general.loop_open">Повтор отрезка: открыть панель</button>
+      <button id="loopBadgeBtn" class="mini-btn" style="width: 100%; margin-top: 6px; display: none;" data-i18n="general.loop_restore_badge">Вернуть плашку повтора</button>
+      <div id="loopHint" class="hint" data-i18n="general.loop_hint">Выделите отрезок видео, и он будет повторяться, пока стоит галочка. Панель открывает и горячая клавиша (вкладка «Клавиши»).</div>
     </div>
 
     <label class="checkbox-field">
       <input type="checkbox" id="showIndicatorOnLoad">
-      <span>Показывать плашку при открытии сайта</span>
+      <span data-i18n="general.show_on_load">Показывать плашку при открытии сайта</span>
+    </label>
+
+    <label class="checkbox-field">
+      <input type="checkbox" id="resumeEnabled">
+      <span data-i18n="general.resume_enable">Предлагать вернуться к месту остановки</span>
     </label>
 
     <div class="field">
-      <label for="digitSeekMode">Перемотка по цифрам (0-9):</label>
+      <label for="resumePromptSec" data-i18n="general.resume_seconds">Сколько секунд показывать предложение:</label>
+      <input type="number" id="resumePromptSec" min="1" max="60" step="1">
+    </div>
+
+    <div class="field">
+      <label for="digitSeekMode" data-i18n="general.digit_seek">Перемотка по цифрам (0-9):</label>
       <select id="digitSeekMode">
-        <option value="both">Цифры и Нумпад (Оба)</option>
-        <option value="digits">Только Цифры (Верхний ряд)</option>
-        <option value="numpad">Только Нумпад</option>
-        <option value="disabled">Отключено</option>
+        <option value="both" data-i18n="general.digit_both">Цифры и Нумпад (Оба)</option>
+        <option value="digits" data-i18n="general.digit_digits">Только Цифры (Верхний ряд)</option>
+        <option value="numpad" data-i18n="general.digit_numpad">Только Нумпад</option>
+        <option value="disabled" data-i18n="general.digit_disabled">Отключено</option>
       </select>
     </div>
 
     <div class="field">
-      <label for="step">Шаг изменения (колесо мыши):</label>
+      <label for="step" data-i18n="general.step">Шаг изменения (колесо мыши):</label>
       <input type="number" id="step" step="0.01">
     </div>
     <div class="field">
-      <label for="resetSpeed">Скорость при сбросе (Ctrl + ЛКМ):</label>
+      <label for="volumeStep" data-i18n="general.volume_step">Шаг громкости (колесо и клавиши, %):</label>
+      <input type="number" id="volumeStep" min="1" max="100" step="1">
+    </div>
+    <div class="field">
+      <label for="resetSpeed" data-i18n="general.reset_speed">Скорость при сбросе (Ctrl + ЛКМ):</label>
       <input type="number" id="resetSpeed" step="0.1" min="0.1" max="16">
     </div>
 
     <div class="row">
       <div class="field">
-        <label for="rewindBackSec">Перемотка назад (сек):</label>
+        <label for="rewindBackSec" data-i18n="general.rewind_back">Перемотка назад (сек):</label>
         <input type="number" id="rewindBackSec" min="1">
       </div>
       <div class="field">
-        <label for="rewindForwardSec">Перемотка вперед (сек):</label>
+        <label for="rewindForwardSec" data-i18n="general.rewind_forward">Перемотка вперед (сек):</label>
         <input type="number" id="rewindForwardSec" min="1">
       </div>
     </div>
     <div class="btn-group">
-      <button class="save-btn" data-save="general">Сохранить</button>
-      <button class="reset-btn" data-reset="general">По умолчанию</button>
+      <button class="save-btn" data-save="general" data-i18n="common.save">Сохранить</button>
+      <button class="reset-btn" data-reset="general" data-i18n="common.reset_default">По умолчанию</button>
+    </div>
+
+    <div class="set-speed-box" style="margin-top: 14px; margin-bottom: 0;">
+      <label style="margin-bottom: 4px;" data-i18n="backup.title">Резервная копия настроек:</label>
+      <div class="hint" style="margin: 0 0 8px;" data-i18n="backup.hint">В копию входят все настройки: клавиши, вид, чёрный список, скорости и громкость сайтов, шрифты, фильтры и шаблоны. Позиции видео для «Вернуться» не входят.</div>
+      <div style="display: flex; gap: 6px; margin-bottom: 6px;">
+        <button id="exportSettingsBtn" class="mini-btn" data-i18n="backup.export">Экспорт в файл</button>
+        <button id="copySettingsBtn" class="mini-btn" data-i18n="backup.copy">Копировать</button>
+      </div>
+      <div style="display: flex; gap: 6px;">
+        <button id="importFileBtn" class="mini-btn" data-i18n="backup.import_file">Импорт из файла</button>
+        <button id="importPasteBtn" class="mini-btn" data-i18n="backup.import_paste">Вставить текст</button>
+      </div>
+      <input type="file" id="importFileInput" accept=".json,application/json" style="display: none;">
+      <div id="importPasteBox" style="display: none; margin-top: 8px;">
+        <textarea id="importPasteText" rows="5" placeholder="Вставьте сюда экспортированные настройки (JSON)" style="resize: vertical;" data-i18n-placeholder="backup.paste_placeholder"></textarea>
+        <button id="importPasteApplyBtn" class="mini-btn" style="width: 100%; margin-top: 6px;" data-i18n="backup.import_apply">Импортировать</button>
+      </div>
+      <div id="backupHint" class="hint"></div>
     </div>
   </div>
 
   <!-- Вкладка Горячие клавиши -->
   <div id="tab-hotkeys" class="tab-content">
+    <div id="bindHint" class="hint" style="margin: 0 0 10px;" data-i18n-html="hotkeys.hint">Нажмите на поле, затем на клавишу, чтобы назначить её. Чтобы <b>убрать бинд</b>, нажмите <b>Esc</b> (или Delete): в поле будет «Не задано», и это действие работать не будет.</div>
     <div class="key-bind">
-      <span>Модификатор ввода скорости</span>
+      <span data-i18n="hotkeys.direct_input">Модификатор ввода скорости</span>
       <input type="text" id="directInputCombo" class="key-input" readonly>
     </div>
     <div class="key-bind">
-      <span>Модификатор таймкода</span>
+      <span data-i18n="hotkeys.timecode">Модификатор таймкода</span>
       <input type="text" id="timecodeModifier" class="key-input" readonly>
     </div>
     <div class="key-bind">
-      <span>Перемотка назад</span>
+      <span data-i18n="hotkeys.rewind_back">Перемотка назад</span>
       <input type="text" id="codeRewindBack" class="key-input" readonly>
     </div>
     <div class="key-bind">
-      <span>Перемотка вперёд</span>
+      <span data-i18n="hotkeys.rewind_forward">Перемотка вперёд</span>
       <input type="text" id="codeRewindForward" class="key-input" readonly>
     </div>
     <div class="key-bind">
-      <span>Перемотка кадра назад</span>
+      <span data-i18n="hotkeys.frame_back">Перемотка кадра назад</span>
       <input type="text" id="codeFrameBack" class="key-input" readonly>
     </div>
     <div class="key-bind">
-      <span>Перемотка кадра вперёд</span>
+      <span data-i18n="hotkeys.frame_forward">Перемотка кадра вперёд</span>
       <input type="text" id="codeFrameForward" class="key-input" readonly>
     </div>
     <div class="key-bind">
-      <span>Отмена перемотки</span>
+      <span data-i18n="hotkeys.reverse">Реверс (вкл/выкл)</span>
+      <input type="text" id="codeReverse" class="key-input" readonly>
+    </div>
+    <div class="key-bind">
+      <span data-i18n="hotkeys.loop">Повтор отрезка (панель)</span>
+      <input type="text" id="codeLoop" class="key-input" readonly>
+    </div>
+    <div class="key-bind">
+      <span data-i18n="hotkeys.undo">Отмена перемотки</span>
       <input type="text" id="undoRewindCombo" class="key-input" readonly>
     </div>
     <div class="key-bind">
-      <span title="Сколько секунд после перемотки её можно отменить. 0 — отмена выключена">Время на отмену (сек)</span>
+      <span title="Сколько секунд после перемотки её можно отменить. 0 — отмена выключена" data-i18n="hotkeys.undo_delay" data-i18n-title="hotkeys.undo_delay_title">Время на отмену (сек)</span>
       <input type="number" id="undoRewindDelaySec" class="key-number" min="0" max="30" step="0.5">
     </div>
+    <div class="key-bind">
+      <span data-i18n="hotkeys.filters">Фильтры видео (вкл/выкл)</span>
+      <input type="text" id="filterToggleCombo" class="key-input" readonly>
+    </div>
+    <div class="vol-group">
+      <div class="vol-group-title" data-i18n="hotkeys.volume_mouse">Громкость: мышь</div>
+      <div class="vol-group-grid">
+        <div class="vol-cell vol-main">
+          <div class="vol-label" data-i18n="hotkeys.hold">Держать</div>
+          <input type="text" id="volumeWheelCombo" class="key-input" readonly>
+        </div>
+        <div class="vol-plus">+</div>
+        <div class="vol-cell vol-up">
+          <div class="vol-label" data-i18n="hotkeys.louder">Громче</div>
+          <input type="text" id="volumeWheelUp" class="key-input" readonly>
+        </div>
+        <div class="vol-cell vol-down">
+          <div class="vol-label" data-i18n="hotkeys.quieter">Тише</div>
+          <input type="text" id="volumeWheelDown" class="key-input" readonly>
+        </div>
+      </div>
+    </div>
+
+    <div class="vol-group">
+      <div class="vol-group-title" data-i18n="hotkeys.volume_keys">Громкость: клавиатура</div>
+      <div class="vol-group-grid">
+        <div class="vol-cell vol-main">
+          <div class="vol-label" data-i18n="hotkeys.hold">Держать</div>
+          <input type="text" id="volumeKeysCombo" class="key-input" readonly>
+        </div>
+        <div class="vol-plus">+</div>
+        <div class="vol-cell vol-up">
+          <div class="vol-label" data-i18n="hotkeys.louder">Громче</div>
+          <input type="text" id="volumeKeysUp" class="key-input" readonly>
+        </div>
+        <div class="vol-cell vol-down">
+          <div class="vol-label" data-i18n="hotkeys.quieter">Тише</div>
+          <input type="text" id="volumeKeysDown" class="key-input" readonly>
+        </div>
+      </div>
+    </div>
+    <div id="volumeBindsHint" class="hint" style="margin: 0 0 8px;" data-i18n="hotkeys.volume_hint">Основную кнопку нужно держать. Это может быть клавиша, кнопка мыши или просто Shift, Ctrl, Alt. В «Громче» и «Тише» можно поставить колесо (нажмите на поле и прокрутите его), клавишу или кнопку мыши. Если убрать основную, блок выключится. Громкость меняется от 0 до 300%, шаг задаётся на вкладке «Основные».</div>
 
     <div class="custom-binds-section">
       <div class="custom-binds-header">
-        <label style="margin: 0;">Быстрые клавиши скоростей:</label>
+        <label style="margin: 0;" data-i18n="hotkeys.custom_speed">Быстрые клавиши скоростей:</label>
       </div>
       <div id="customBindsList" class="custom-binds-list"></div>
-      <button id="addCustomBindBtn" class="add-bind-btn" title="Добавить клавишу скорости">+</button>
+      <button id="addCustomBindBtn" class="add-bind-btn" title="Добавить клавишу скорости" data-i18n-title="hotkeys.custom_speed_add">+</button>
     </div>
 
     <div class="custom-binds-section">
       <div class="custom-binds-header">
-        <label style="margin: 0;">Быстрые клавиши перемотки (сек):</label>
+        <label style="margin: 0;" data-i18n="hotkeys.custom_rewind">Быстрые клавиши перемотки (сек):</label>
       </div>
       <div id="customRewindBindsList" class="custom-binds-list"></div>
-      <button id="addCustomRewindBindBtn" class="add-bind-btn" title="Добавить клавишу перемотки">+</button>
+      <button id="addCustomRewindBindBtn" class="add-bind-btn" title="Добавить клавишу перемотки" data-i18n-title="hotkeys.custom_rewind_add">+</button>
     </div>
 
     <div class="btn-group">
-      <button class="save-btn" data-save="hotkeys">Сохранить</button>
-      <button class="reset-btn" data-reset="hotkeys">По умолчанию</button>
+      <button class="save-btn" data-save="hotkeys" data-i18n="common.save">Сохранить</button>
+      <button class="reset-btn" data-reset="hotkeys" data-i18n="common.reset_default">По умолчанию</button>
     </div>
   </div>
 
@@ -646,67 +1273,117 @@
   <div id="tab-design" class="tab-content">
     <div class="row">
       <div class="field">
-        <label for="textColor">Цвет текста:</label>
+        <label for="textColor" data-i18n="design.text_color">Цвет текста:</label>
         <input type="color" id="textColor">
       </div>
       <div class="field">
-        <label for="bgColor">Цвет фона:</label>
+        <label for="bgColor" data-i18n="design.bg_color">Цвет фона:</label>
         <input type="color" id="bgColor">
       </div>
     </div>
     <div class="field">
       <div class="label-with-value">
-        <label for="bgOpacity">Прозрачность фона:</label>
+        <label for="bgOpacity" data-i18n="design.bg_opacity">Прозрачность фона:</label>
         <span id="bgOpacityValue" style="color: var(--text-muted); font-size: 12px;">85%</span>
       </div>
       <input type="range" id="bgOpacity" min="0.1" max="1" step="0.05">
     </div>
     <div class="field">
-      <label for="fontSize">Размер шрифта (px):</label>
+      <label for="fontSize" data-i18n="design.font_size">Размер шрифта (px):</label>
       <input type="number" id="fontSize" min="8" max="60">
     </div>
     <div class="field">
-      <label for="fontFamily">Шрифт расширения:</label>
+      <label for="fontFamily" data-i18n="design.font_family">Шрифт расширения:</label>
       <select id="fontFamily"></select>
       <div class="font-actions">
-        <button type="button" id="uploadFontBtn" class="mini-btn">Загрузить свой шрифт…</button>
-        <button type="button" id="deleteFontBtn" class="mini-btn danger" disabled>Удалить</button>
+        <button type="button" id="uploadFontBtn" class="mini-btn" data-i18n="design.font_upload">Загрузить свой шрифт…</button>
+        <button type="button" id="deleteFontBtn" class="mini-btn danger" disabled data-i18n="common.delete">Удалить</button>
       </div>
       <input type="file" id="fontFileInput" accept=".ttf,.otf,.woff,.woff2" hidden>
-      <div id="fontHint" class="hint">TTF, OTF, WOFF или WOFF2, до 2 МБ. Шрифт применяется к этому меню и к плашкам на странице.</div>
+      <div id="fontHint" class="hint" data-i18n="design.font_hint">TTF, OTF, WOFF или WOFF2, до 2 МБ. Шрифт применяется к этому меню и к плашкам на странице.</div>
     </div>
     <div class="field">
-      <label for="posNormal">Позиция (Обычный режим):</label>
+      <label for="posNormal" data-i18n="design.pos_normal">Позиция (Обычный режим):</label>
       <select id="posNormal">
-        <option value="top-left">Сверху слева</option>
-        <option value="top-center">Сверху по центру</option>
-        <option value="top-right">Сверху справа</option>
-        <option value="bottom-left">Снизу слева</option>
-        <option value="bottom-center">Снизу по центру</option>
-        <option value="bottom-right">Снизу справа</option>
+        <option value="top-left" data-i18n="pos.top_left">Сверху слева</option>
+        <option value="top-center" data-i18n="pos.top_center">Сверху по центру</option>
+        <option value="top-right" data-i18n="pos.top_right">Сверху справа</option>
+        <option value="bottom-left" data-i18n="pos.bottom_left">Снизу слева</option>
+        <option value="bottom-center" data-i18n="pos.bottom_center">Снизу по центру</option>
+        <option value="bottom-right" data-i18n="pos.bottom_right">Снизу справа</option>
       </select>
     </div>
     <div class="field">
-      <label for="posFullscreen">Позиция (Полноэкранный режим):</label>
+      <label for="posFullscreen" data-i18n="design.pos_fullscreen">Позиция (Полноэкранный режим):</label>
       <select id="posFullscreen">
-        <option value="top-left">Сверху слева</option>
-        <option value="top-center">Сверху по центру</option>
-        <option value="top-right">Сверху справа</option>
-        <option value="bottom-left">Снизу слева</option>
-        <option value="bottom-center">Снизу по центру</option>
-        <option value="bottom-right">Снизу справа</option>
+        <option value="top-left" data-i18n="pos.top_left">Сверху слева</option>
+        <option value="top-center" data-i18n="pos.top_center">Сверху по центру</option>
+        <option value="top-right" data-i18n="pos.top_right">Сверху справа</option>
+        <option value="bottom-left" data-i18n="pos.bottom_left">Снизу слева</option>
+        <option value="bottom-center" data-i18n="pos.bottom_center">Снизу по центру</option>
+        <option value="bottom-right" data-i18n="pos.bottom_right">Снизу справа</option>
       </select>
     </div>
     <div class="btn-group">
-      <button class="save-btn" data-save="design">Сохранить</button>
-      <button class="reset-btn" data-reset="design">По умолчанию</button>
+      <button class="save-btn" data-save="design" data-i18n="common.save">Сохранить</button>
+      <button class="reset-btn" data-reset="design" data-i18n="common.reset_default">По умолчанию</button>
     </div>
   </div>
 
   <!-- Вкладка Черный список -->
+  <!-- Вкладка Фильтры -->
+  <div id="tab-filters" class="tab-content">
+    <label class="checkbox-field" style="margin-bottom: 6px;">
+      <input type="checkbox" id="filterOn">
+      <span data-i18n="filters.enabled">Фильтры включены</span>
+    </label>
+    <div id="filterHint" class="hint" style="margin: 0 0 10px;">Быстро включить и выключить: <b id="filterHotkeyText">Shift + F</b> (клавишу можно сменить на вкладке «Клавиши»). Фильтры действуют на все видео страницы и накладываются друг на друга. Изменения видно сразу.</div>
+
+    <div class="filter-preview-wrap"><div id="filterPreview" class="filter-preview"></div></div>
+
+    <div class="field">
+      <label for="filterScope" data-i18n="filters.scope_label">Настройки действуют на:</label>
+      <div style="display: flex; gap: 6px;">
+        <select id="filterScope" style="flex: 1;"></select>
+        <button id="filterAddSiteBtn" class="mini-btn" style="flex: 0 0 auto;" title="Добавить отдельные настройки для сайта" data-i18n="filters.add_site_btn" data-i18n-title="filters.add_site_title">+ Сайт</button>
+      </div>
+      <div id="filterAddSiteRow" class="filter-add-site" style="display: none;">
+        <input type="text" id="filterAddSiteInput" placeholder="example.com">
+        <button id="filterAddSiteCurrent" class="mini-btn" title="Подставить сайт открытой вкладки" data-i18n="filters.add_site_current" data-i18n-title="filters.add_site_current_title">Текущий</button>
+        <button id="filterAddSiteOk" class="mini-btn" data-i18n="filters.add_site_ok">Добавить</button>
+      </div>
+      <div id="filterScopeHint" class="hint"></div>
+      <button id="filterDeleteSiteBtn" class="mini-btn danger" style="display: none; margin-top: 6px;" data-i18n="filters.delete_site">Удалить настройки этого сайта</button>
+    </div>
+
+    <div id="filterControls"></div>
+
+    <label class="checkbox-field" style="margin-bottom: 8px;">
+      <input type="checkbox" id="filterFlipH">
+      <span data-i18n="filters.flip_h">Отразить по горизонтали</span>
+    </label>
+    <label class="checkbox-field" style="margin-bottom: 8px;">
+      <input type="checkbox" id="filterFlipV">
+      <span data-i18n="filters.flip_v">Отразить по вертикали</span>
+    </label>
+
+    <div class="btn-group">
+      <button class="reset-btn" id="filterResetAllBtn" data-i18n="filters.reset_all">Сбросить всё</button>
+    </div>
+
+    <div class="custom-binds-section">
+      <div class="custom-binds-header">
+        <label style="margin: 0;" data-i18n="filters.templates">Шаблоны:</label>
+      </div>
+      <button id="filterSaveTemplateBtn" class="mini-btn" style="width: 100%;" data-i18n="filters.template_save">+ Сохранить текущие настройки как шаблон</button>
+      <div id="filterTemplates" class="tpl-grid"></div>
+      <div id="filterTemplatesHint" class="hint"></div>
+    </div>
+  </div>
+
   <div id="tab-blacklist" class="tab-content">
     <div class="field">
-      <label for="addDomainInput">Добавить домен в список:</label>
+      <label for="addDomainInput" data-i18n="blacklist.add_domain">Добавить домен в список:</label>
       <div style="display: flex; gap: 6px;">
         <input type="text" id="addDomainInput" placeholder="youtube.com">
         <button id="addDomainBtn" style="width: 50px; background: var(--accent); border: none; border-radius: 6px; color: white; font-weight: bold; cursor: pointer;">+</button>
@@ -716,49 +1393,110 @@
     <div id="blacklistContainer" class="blacklist-container"></div>
 
     <div class="btn-group">
-      <button class="save-btn" data-save="blacklist">Сохранить</button>
-      <button class="reset-btn" data-reset="blacklist">По умолчанию</button>
+      <button class="save-btn" data-save="blacklist" data-i18n="common.save">Сохранить</button>
+      <button class="reset-btn" data-reset="blacklist" data-i18n="common.reset_default">По умолчанию</button>
     </div>
   </div>
 
   <!-- Модальное окно справки (i) -->
   <div id="infoModal" class="modal-overlay">
     <div class="modal-box">
-      <h3>Справка по функциям</h3>
-      <p><b>⚡ Управление скоростью:</b></p>
+      <h3 data-i18n="help.title">Справка по функциям</h3>
+      <p><b data-i18n="help.speed.title">⚡ Управление скоростью:</b></p>
       <ul>
-        <li><b>Ctrl + Колесо мыши:</b> плавное изменение скорости видео под курсором.</li>
-        <li><b>Ctrl + ЛКМ:</b> сброс скорости до значения из настроек (по умолчанию 1.0x).</li>
-        <li><b>Ctrl + Shift + цифры:</b> прямое написание любой скорости (например, 2.5x).</li>
+        <li data-i18n-html="help.speed.wheel"><b>Ctrl + Колесо мыши:</b> плавное изменение скорости видео под курсором.</li>
+        <li data-i18n-html="help.speed.reset"><b>Ctrl + ЛКМ:</b> сброс скорости до значения из настроек (по умолчанию 1.0x).</li>
+        <li data-i18n-html="help.speed.direct"><b>Ctrl + Shift + цифры:</b> прямое написание любой скорости (например, 2.5x). Дробную часть можно ставить клавишами <b>, . /</b> на любой раскладке (на нумпаде тоже работает точка). Пока на экране плашка ввода, эти клавиши ставят точку (одну) и не перематывают кадры и не открывают поиск на сайте. После точки или когда плашка исчезла, они работают как обычно. Если ошиблись, <b>Backspace</b> или <b>Delete</b> стирают последний символ. Когда стёрт последний, ввод отменяется и скорость не меняется.</li>
       </ul>
-      <p><b>⏩ Перемотка:</b></p>
+      <p><b data-i18n="help.rewind.title">⏩ Перемотка:</b></p>
       <ul>
-        <li><b>J / L:</b> быстрая перемотка назад / вперед на заданные секунды.</li>
-        <li><b>&lt; / &gt; (Запятая / Точка):</b> покадровая перемотка назад и вперед.</li>
-        <li><b>0-9:</b> переход к % видео (0 = 0%, 5 = 50%, 9 = 90%).</li>
-        <li><b>Ctrl + Z:</b> отмена перемотки, если нажать сразу после неё. Сочетание и время на отмену меняются на вкладке «Клавиши».</li>
+        <li data-i18n-html="help.rewind.jl"><b>J / L:</b> быстрая перемотка назад / вперед на заданные секунды.</li>
+        <li data-i18n-html="help.rewind.frames"><b>&lt; / &gt; (Запятая / Точка):</b> покадровая перемотка назад и вперед.</li>
+        <li data-i18n-html="help.rewind.digits"><b>0-9:</b> переход к % видео (0 = 0%, 5 = 50%, 9 = 90%).</li>
+        <li data-i18n-html="help.rewind.undo"><b>Ctrl + Z:</b> отмена перемотки, если нажать сразу после неё. Сочетание и время на отмену меняются на вкладке «Клавиши».</li>
       </ul>
-      <p><b>🔊 Усиление громкости:</b></p>
+      <p><b data-i18n="help.loop.title">🔁 Повтор отрезка:</b></p>
       <ul>
-        <li>Ползунок на вкладке «Основные» усиливает звук до 300% и запоминает значение для текущего сайта.</li>
-        <li>Если звук не усиливается, сайт защищает своё видео. Для отдельных сайтов усиление можно отключить в чёрном списке.</li>
+        <li data-i18n-html="help.loop.open">Кнопка на вкладке «Основные» или клавиша <b>G</b> (меняется) открывает панель слева снизу от видео.</li>
+        <li data-i18n-html="help.loop.range">Начало и конец задаются таймкодами (<b>1:23</b>, <b>83</b>, <b>1:02:03</b>, можно с десятыми: <b>1:23.5</b>) или мышью на мини-шкале: потяните по шкале, чтобы выделить отрезок, или двигайте его края и сам отрезок. Кнопка «Сейчас» берёт текущее время видео.</li>
+        <li data-i18n-html="help.loop.repeat">Пока стоит галочка «Повторять отрезок», видео в конце отрезка возвращается на его начало. Крестик закрывает панель и останавливает повтор.</li>
       </ul>
-      <p><b>⏱ Ввод таймкода:</b></p>
+      <p><b data-i18n="help.filters.title">🎨 Фильтры видео:</b></p>
       <ul>
-        <li>Зажмите <b>ALT</b> и нажмите цифру, чтобы начать ввод таймкода. Далее ALT можно отпустить.</li>
-        <li>Формат ввода <code>[00:00:00]</code>. Наберите <code>200</code> — получите 2:00 мин.</li>
+        <li data-i18n-html="help.filters.toggle"><b>Shift + F</b> включает и выключает фильтры (клавишу можно сменить). Размытие, яркость, контраст, оттенки серого, оттенок (по цвету из палитры), инверсия, насыщенность, сепия и отражение накладываются друг на друга.</li>
+        <li data-i18n-html="help.filters.scope">Настройки можно задать для всех сайтов или отдельно для сайта (кнопка «+ Сайт»). У сайта свои значения важнее общих. Для сайтов из чёрного списка фильтры отключаются галочкой.</li>
+        <li data-i18n-html="help.filters.templates">Шаблоны: сохраните текущие настройки, затем нажмите на шаблон, чтобы применить его к выбранной области. Шаблоны можно перетаскивать, переименовывать и менять им значок (эмодзи или картинка).</li>
       </ul>
-      <button id="closeInfoBtn" class="modal-close-btn">Понятно</button>
+      <p data-i18n-html="help.backup"><b>💾 Резервная копия:</b> на вкладке «Основные» можно выгрузить все настройки в файл и загрузить обратно. Импорт заменяет текущие настройки.</p>
+      <p><b data-i18n="help.resume.title">↩ Возврат к месту остановки:</b></p>
+      <ul>
+        <li data-i18n-html="help.resume.1">Расширение запоминает, где вы остановили видео. Когда вы откроете его снова, внизу слева появится плашка «Вернуться». Она скрывается сама через заданное число секунд или по крестику.</li>
+        <li data-i18n-html="help.resume.2">Показ и время плашки меняются на вкладке «Основные». Для отдельных сайтов функцию можно отключить в чёрном списке.</li>
+        <li data-i18n-html="help.resume.3">Запоминаются только видео длиннее минуты, прямые эфиры не запоминаются.</li>
+      </ul>
+      <p><b data-i18n="help.reverse.title">◀◀ Реверс (видео назад):</b></p>
+      <ul>
+        <li data-i18n-html="help.reverse.1"><b>R</b> или галочка «Играть видео назад» на вкладке «Основные»: видео и звук идут в обратную сторону с вашей скоростью. Повторное нажатие выключает реверс, и видео продолжает играть вперёд.</li>
+        <li data-i18n-html="help.reverse.2">Пробел, K, Esc, стрелки или клик по картинке останавливают реверс на паузе.</li>
+        <li data-i18n-html="help.reverse.3">Это эксперимент: браузер не умеет играть назад, поэтому видео записывается короткими кусками и проигрывается наоборот. Перед стартом нужна пауза около секунды, картинка немного мягче оригинала, на скорости не 1× тон звука меняется, как у магнитофонной ленты, а на видео с защитой сайта реверс недоступен.</li>
+      </ul>
+      <p><b data-i18n="help.keys.title">⌨ Свои клавиши:</b></p>
+      <ul>
+        <li data-i18n-html="help.keys.1">На вкладке «Клавиши» нажмите на поле и затем на нужную клавишу (или кнопку мыши).</li>
+        <li data-i18n-html="help.keys.2"><b>Убрать бинд:</b> нажмите на поле и затем <b>Esc</b> (или Delete / Backspace). В поле будет «Не задано», и это действие перестанет срабатывать. Сами Esc, Delete и Backspace назначить нельзя, они нужны для очистки. Вернуть стандартные клавиши можно кнопкой «По умолчанию».</li>
+      </ul>
+      <p><b data-i18n="help.volume.title">🔊 Громкость и усиление:</b></p>
+      <ul>
+        <li data-i18n-html="help.volume.wheel"><b>Правая кнопка мыши + колесо:</b> зажмите кнопку над плеером (в том числе в полноэкранном режиме) и крутите колесо: вверх громче, вниз тише. Громкость меняется от 0 до 300%. До 100% это обычная громкость видео, выше включается усиление. После прокрутки контекстное меню не открывается.</li>
+        <li data-i18n-html="help.volume.keys"><b>Shift + ↑ / ↓:</b> то же с клавиатуры. Работает и с левым, и с правым Shift. Если держать клавиши, громкость меняется непрерывно. В текстовых полях сочетание не перехватывается, там Shift + стрелки выделяют текст.</li>
+        <li data-i18n-html="help.volume.custom"><b>Свои клавиши:</b> на вкладке «Клавиши» два блока громкости (мышь и клавиатура). В каждом слева основная кнопка, которую нужно держать (клавиша, кнопка мыши или просто Shift, Ctrl, Alt), а справа «Громче» и «Тише». На них можно поставить колесо вверх или вниз (нажмите на поле и прокрутите колесо), клавишу или кнопку мыши. Так можно, например, поменять направление колеса или перенести громкость на другие клавиши. Шаг (по умолчанию 5%) меняется на вкладке «Основные».</li>
+        <li data-i18n-html="help.volume.boost">Ползунок на вкладке «Основные» усиливает звук до 300% и запоминает значение для текущего сайта.</li>
+        <li data-i18n-html="help.volume.protected">Если звук не усиливается, сайт защищает своё видео. Для отдельных сайтов колесо, клавиши громкости и усиление можно отключить в чёрном списке.</li>
+      </ul>
+      <p><b data-i18n="help.timecode.title">⏱ Ввод таймкода:</b></p>
+      <ul>
+        <li data-i18n-html="help.timecode.1">Зажмите <b>ALT</b> и нажмите цифру, чтобы начать ввод таймкода. Далее ALT можно отпустить.</li>
+        <li data-i18n-html="help.timecode.2">Формат ввода <code>[00:00:00]</code>. Наберите <code>200</code> — получите 2:00 мин.</li>
+      </ul>
+      <p><b data-i18n="help.language.title">🌐 Язык интерфейса:</b></p>
+      <ul>
+        <li data-i18n-html="help.language.1">Кнопка с флагом в шапке открывает список языков. Он собирается из папки <code>lang</code> сам: чтобы добавить язык, положите туда файл вроде <code>kk.json</code> (проще всего скопировать <code>ru.json</code> и перевести). Менять код расширения не нужно. Если язык не появился, обновите расширение на странице расширений браузера.</li>
+        <li data-i18n-html="help.language.2">В списке есть поиск. Кнопка «Скрыть определённые языки» убирает ненужные языки из общего списка: они переезжают во вкладку «Скрытые языки», где на них всё ещё можно переключиться или вернуть их в общий список.</li>
+        <li data-i18n-html="help.language.3">Для языков, которые пишутся справа налево (арабский, иврит, персидский и другие), интерфейс зеркалится сам. Направление задаёт ключ <code>language.dir</code> в файле языка.</li>
+      </ul>
+      <button id="closeInfoBtn" class="modal-close-btn" data-i18n="common.got_it">Понятно</button>
     </div>
   </div>
 
   <div class="donate-container">
-    <a href="https://buymeacoffee.com/Day_Fanton" target="_blank" class="donate-btn">
+    <a href="https://buymeacoffee.com/Day_Fanton" target="_blank" class="donate-btn" data-i18n="donate.button">
       ☕ Поддержать автора
     </a>
     <div class="author-credit">by Day_Fanton</div>
   </div>
 
-  <script src="popup.js"></script>
+  <!-- Выбор языка. Содержимое строит lang-ui.js -->
+  <div id="langModal" class="modal-overlay">
+    <div class="modal-box lang-box">
+      <div class="lang-head">
+        <h3 id="langTitle" data-i18n="language.title">Язык</h3>
+        <button id="langCloseBtn" class="lang-icon-btn" type="button" title="Закрыть" data-i18n-title="common.close">✕</button>
+      </div>
+      <input type="search" id="langSearch" placeholder="Поиск языка..." data-i18n-placeholder="language.search_placeholder" autocomplete="off" spellcheck="false">
+      <div id="langHint" class="lang-hint" hidden></div>
+      <div id="langList" class="lang-list"></div>
+      <div id="langConfirm" class="lang-confirm" hidden>
+        <p id="langConfirmText"></p>
+        <div class="lang-actions">
+          <button id="langConfirmYes" class="danger" type="button"></button>
+          <button id="langConfirmNo" type="button"></button>
+        </div>
+      </div>
+      <div id="langActions" class="lang-actions"></div>
+    </div>
+  </div>
+
+  <!-- i18n.js сначала загружает язык, потом запускает popup.js и lang-ui.js -->
+  <script src="i18n.js" data-then="popup.js lang-ui.js"></script>
 </body>
 </html>
