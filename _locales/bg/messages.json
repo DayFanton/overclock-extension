@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Скорост, звук, повторение, обратно възпроизвеждане и филтри за всяко видео.",
+    "description": "Short description (max 132 characters)"
+  }
+}

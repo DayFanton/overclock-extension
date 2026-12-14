@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Velocitat, volum, bucle, reproducció inversa i filtres per a qualsevol vídeo.",
+    "description": "Short description (max 132 characters)"
+  }
+}

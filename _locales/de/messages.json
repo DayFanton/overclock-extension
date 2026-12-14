@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Tempo, Lautstärke, Schleife, Rückwärtsspiel und Filter für jedes Video.",
+    "description": "Short description (max 132 characters)"
+  }
+}

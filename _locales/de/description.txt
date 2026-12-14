@@ -1,0 +1,54 @@
+Tempo, Lautstärke, Schleife, Rückwärtsspiel und Filter für jedes Video.
+
+Overclock gibt dir die volle Kontrolle über Video und Audio auf jeder Website: YouTube, Twitch, Telegram Web, Anime- und Filmseiten, Streams und jeden anderen HTML5-Player.
+
+⚡ Geschwindigkeitssteuerung
+• Ctrl + Mausrad: stufenlose Änderung der Geschwindigkeit des Videos unter dem Cursor.
+• Ctrl + Linksklick: Geschwindigkeit auf den Wert aus den Einstellungen zurücksetzen (standardmäßig 1.0x).
+• Ctrl + Shift + Ziffern: beliebige Geschwindigkeit direkt eingeben (z. B. 2.5x).
+• Das Tempo wird für jede Website separat gespeichert.
+
+🔊 Lautstärke und Verstärkung
+• Rechte Maustaste + Mausrad: Die Taste über dem Player (auch im Vollbildmodus) gedrückt halten und das Rad drehen: nach oben lauter, nach unten leiser.
+• Shift + ↑ / ↓: dasselbe über die Tastatur.
+• Der Regler im Tab „Allgemein“ verstärkt den Ton bis 300% und merkt sich den Wert für die aktuelle Website.
+
+⏩ Spulen
+• J / L: schnelles Zurück- / Vorspulen um die festgelegten Sekunden.
+• < / > (Komma / Punkt): Spulen um einzelne Bilder zurück und vor.
+• 0-9: Sprung zu einer Stelle im Video in Prozent (0 = 0%, 5 = 50%, 9 = 90%).
+• ALT gedrückt halten und eine Ziffer drücken, um die Timecode-Eingabe zu starten. Danach kann ALT losgelassen werden.
+• Ctrl + Z: Spulen rückgängig machen, wenn unmittelbar danach gedrückt. Tastenkombination und Zeit zum Rückgängigmachen lassen sich im Tab „Tasten“ ändern.
+
+🔁 Abschnittswiederholung
+• Die Schaltfläche im Tab „Allgemein“ oder die Taste G (änderbar) öffnet das Panel links unten am Video.
+• Anfang und Ende werden per Timecode festgelegt (1:23, 83, 1:02:03, auch mit Zehntelsekunden: 1:23.5) oder mit der Maus auf der Mini-Zeitleiste: Über die Leiste ziehen, um einen Abschnitt zu markieren, oder dessen Ränder und den Abschnitt selbst verschieben.
+• Solange das Häkchen bei „Abschnitt wiederholen“ gesetzt ist, springt das Video am Ende des Abschnitts zu dessen Anfang zurück. Das Kreuz schließt das Panel und beendet die Wiederholung.
+
+↩ Fortsetzen an der letzten Stelle
+• Die Erweiterung merkt sich, wo das Video angehalten wurde. Wird es erneut geöffnet, erscheint links unten die Anzeige „Fortsetzen“. Sie verschwindet von selbst nach der eingestellten Zahl von Sekunden oder per Kreuz.
+• Gemerkt werden nur Videos, die länger als eine Minute sind. Livestreams werden nicht gemerkt.
+
+◀◀ Reverse (Video rückwärts)
+• R oder das Häkchen „Video rückwärts abspielen“ im Tab „Allgemein“: Video und Ton laufen mit der eingestellten Geschwindigkeit rückwärts. Erneutes Drücken schaltet Reverse aus, und das Video spielt wieder vorwärts weiter.
+• Das ist ein Experiment: Der Browser kann nicht rückwärts abspielen, daher wird das Video in kurzen Stücken aufgenommen und umgekehrt wiedergegeben.
+
+🎨 Videofilter
+• Shift + F schaltet die Filter ein und aus (die Taste lässt sich ändern). Weichzeichner, Helligkeit, Kontrast, Graustufen, Farbton (per Farbe aus der Palette), Invertierung, Sättigung, Sepia und Spiegelung werden miteinander kombiniert.
+• Die Einstellungen lassen sich für alle Websites oder einzeln für eine Website festlegen (Schaltfläche „+ Website“). Die Werte einer Website haben Vorrang vor den allgemeinen. Für Websites aus der Sperrliste werden die Filter per Häkchen deaktiviert.
+• Vorlagen: Aktuelle Einstellungen speichern, dann auf eine Vorlage klicken, um sie auf den gewählten Bereich anzuwenden. Vorlagen lassen sich verschieben, umbenennen und mit einem Symbol (Emoji oder Bild) versehen.
+
+Passe es an dich an
+• Im Tab „Tasten“ auf das Feld und dann auf die gewünschte Taste (oder Maustaste) klicken.
+• Belegung entfernen: Auf das Feld klicken und dann Esc (oder Delete / Backspace) drücken.
+• Farben, Deckkraft, Schriftgröße und Position der Anzeigen auf dem Bildschirm anpassen.
+• TTF, OTF, WOFF oder WOFF2, bis 2 MB. Die Schrift wird auf dieses Menü und auf die Anzeigen auf der Seite angewendet.
+• Sperrliste: Schalte jede einzelne Funktion auf jeder Website ab.
+• 💾 Sicherung: Im Tab „Allgemein“ lassen sich alle Einstellungen in eine Datei exportieren und wieder laden. Der Import ersetzt die aktuellen Einstellungen.
+• 180 sprachen
+• Die Liste hat eine Suche.
+
+Datenschutz
+Overclock arbeitet vollständig in deinem Browser. Es sammelt, sendet oder verkauft keine Daten. Die einzige verwendete Berechtigung ist „storage“, um deine Einstellungen zu speichern.
+
+Day_Fanton

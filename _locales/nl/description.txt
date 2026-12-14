@@ -1,0 +1,54 @@
+Snelheid, volume, lus, omgekeerd afspelen en filters voor elke video.
+
+Overclock geeft je volledige controle over video en audio op elke website: YouTube, Twitch, Telegram Web, anime- en filmsites, streams en elke andere HTML5-speler.
+
+⚡ Snelheidsregeling
+• Ctrl + muiswiel: de snelheid van de video onder de cursor soepel wijzigen.
+• Ctrl + linkermuisklik: de snelheid terugzetten naar de waarde uit de instellingen (standaard 1,0x).
+• Ctrl + Shift + cijfers: typ rechtstreeks een willekeurige snelheid (bijvoorbeeld 2,5x).
+• De snelheid wordt per site apart onthouden.
+
+🔊 Volume en versterking
+• Rechtermuisknop + wiel: houd de knop boven de speler ingedrukt (ook op volledig scherm) en draai aan het wiel: omhoog is luider, omlaag is zachter.
+• Shift + ↑ / ↓: hetzelfde via het toetsenbord.
+• De schuifregelaar op het tabblad “Algemeen” versterkt het geluid tot 300% en onthoudt de waarde voor de huidige site.
+
+⏩ Spoelen
+• J / L: snel terug- / vooruitspoelen met het ingestelde aantal seconden.
+• < / > (komma / punt): frame voor frame terug en vooruit.
+• 0-9: naar een % van de video springen (0 = 0%, 5 = 50%, 9 = 90%).
+• Houd ALT ingedrukt en druk op een cijfer om een tijdcode in te voeren. Daarna kun je ALT loslaten.
+• Ctrl + Z: een spoelactie ongedaan maken als je er direct na drukt. De sneltoets en de tijd voor ongedaan maken wijzig je op het tabblad “Sneltoetsen”.
+
+🔁 Fragmentlus
+• De knop op het tabblad “Algemeen” of de toets G (kan worden gewijzigd) opent een paneel linksonder in de video.
+• Begin en einde stel je in met tijdcodes (1:23, 83, 1:02:03, tienden zijn toegestaan: 1:23.5) of met de muis op de mini-tijdlijn: sleep langs de tijdlijn om een fragment te selecteren, of verplaats de randen en het fragment zelf.
+• Zolang “Fragment herhalen” is aangevinkt, springt de video terug naar het begin van het fragment wanneer het einde is bereikt. De knop X sluit het paneel en stopt de lus.
+
+↩ Verder kijken waar je was gebleven
+• De extensie onthoudt waar je met een video was gestopt. Wanneer je hem opnieuw opent, verschijnt linksonder een label “Hervatten”. Het verdwijnt vanzelf na het ingestelde aantal seconden, of met de knop X.
+• Alleen video's langer dan een minuut worden onthouden; livestreams worden niet onthouden.
+
+◀◀ Reverse (video achteruit)
+• R of het vakje “Video achteruit afspelen” op het tabblad “Algemeen”: video en geluid worden in de tegenovergestelde richting afgespeeld met jouw snelheid. Nogmaals drukken zet reverse uit en de video speelt weer vooruit.
+• Dit is een experiment: de browser kan niet achteruit afspelen, dus de video wordt in korte stukken opgenomen en omgekeerd afgespeeld.
+
+🎨 Videofilters
+• Shift + F zet filters aan en uit (de toets kan worden gewijzigd). Vervaging, helderheid, contrast, grijswaarden, tint (via een kleur uit het palet), omkeren, verzadiging, sepia en spiegelen worden op elkaar gestapeld.
+• Instellingen kunnen voor alle sites of apart voor één site worden ingesteld (de knop “+ Site”).
+• Sjablonen: sla de huidige instellingen op en klik dan op een sjabloon om het toe te passen op het gekozen bereik. Sjablonen kunnen worden versleept, hernoemd en van een pictogram (emoji of afbeelding) worden voorzien.
+
+Maak het jouw eigen
+• Klik op het tabblad “Sneltoetsen” op een veld en dan op de gewenste toets (of een muisknop).
+• Een toewijzing verwijderen: klik op het veld en dan op Esc (of Delete / Backspace).
+• Wijzig kleuren, dekking, lettergrootte en positie van de meldingen op het scherm.
+• TTF, OTF, WOFF of WOFF2, tot 2 MB. Het lettertype wordt toegepast op dit menu en op de labels op de pagina.
+• Zwarte lijst: schakel elke afzonderlijke functie uit op elke site.
+• 💾 Back-up: op het tabblad “Algemeen” kun je alle instellingen naar een bestand exporteren en weer terugladen. Importeren vervangt de huidige instellingen.
+• 180 talen
+• De lijst heeft een zoekfunctie.
+
+Privacy
+Overclock werkt volledig in je browser. Het verzamelt, verstuurt of verkoopt geen gegevens. De enige toestemming die het gebruikt is “storage”, om je instellingen op te slaan.
+
+Day_Fanton

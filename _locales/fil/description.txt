@@ -1,0 +1,54 @@
+Bilis, lakas ng tunog, loop, pabalik na pag-play at mga filter para sa anumang video.
+
+Binibigyan ka ng Overclock ng buong kontrol sa video at audio sa anumang website: YouTube, Facebook, Telegram Web, mga anime at movie site, mga stream, at anumang iba pang HTML5 player.
+
+⚡ Kontrol sa bilis
+• Ctrl + Mouse wheel: maayos na pagbabago ng bilis ng video sa ilalim ng cursor.
+• Ctrl + Kaliwang click: i-reset ang bilis sa value mula sa mga setting (default 1.0x).
+• Ctrl + Shift + mga numero: direktang pag-type ng anumang bilis (halimbawa, 2.5x).
+• Hiwalay na naaalala ang bilis para sa bawat site.
+
+🔊 Volume at pagpapalakas
+• Kanang click + wheel: hawakan ang button sa ibabaw ng player (pati sa fullscreen mode) at i-scroll ang wheel: pataas para palakasin, pababa para hinaan.
+• Shift + ↑ / ↓: ganoon din sa keyboard.
+• Pinapalakas ng slider sa tab na “Pangkalahatan” ang tunog hanggang 300% at naaalala ang value para sa kasalukuyang site.
+
+⏩ Rewind
+• J / L: mabilis na pag-rewind paatras / pasulong ng itinakdang segundo.
+• < / > (Kuwit / Tuldok): pag-rewind ng frame paatras at pasulong.
+• 0-9: lumipat sa % ng video (0 = 0%, 5 = 50%, 9 = 90%).
+• Hawakan ang ALT at pindutin ang isang numero para simulan ang pag-type ng timecode. Pagkatapos, maaari nang bitawan ang ALT.
+• Ctrl + Z: i-undo ang pag-rewind kung pinindot kaagad pagkatapos nito. Mapapalitan ang kombinasyon at oras para mag-undo sa tab na “Mga key”.
+
+🔁 Pag-uulit ng segment
+• Ang button sa tab na “Pangkalahatan” o ang key na G (mapapalitan) ay nagbubukas ng panel sa kaliwang ibaba ng video.
+• Itinatakda ang simula at wakas gamit ang mga timecode (1:23, 83, 1:02:03, puwede ring may decimal: 1:23.5) o gamit ang mouse sa mini-timeline: i-drag sa timeline para pumili ng segment, o ilipat ang mga gilid nito at ang mismong segment.
+• Habang may tsek ang “Ulitin ang segment”, bumabalik ang video sa simula ng segment kapag nasa dulo na ito. Isinasara ng X ang panel at inihihinto ang pag-uulit.
+
+↩ Pagbalik sa pinahintuan
+• Naaalala ng extension kung saan mo itinigil ang video. Kapag binuksan mo itong muli, lalabas sa kaliwang ibaba ang badge na “Bumalik”. Nawawala ito nang kusa pagkalipas ng itinakdang bilang ng segundo o kapag pinindot ang X.
+• Mga video lang na mahigit isang minuto ang naaalala; hindi naaalala ang mga live stream.
+
+◀◀ Reverse (video paurong)
+• R o ang checkbox na “I-play ang video nang paurong” sa tab na “Pangkalahatan”: paurong na tumatakbo ang video at tunog sa bilis mo. Ino-off ng muling pagpindot ang reverse at magpapatuloy ang video sa pag-play nang pasulong.
+• Eksperimento ito: hindi kayang mag-play nang paurong ng browser, kaya nire-record ang video sa maiikling piraso at pinapatugtog nang baligtad.
+
+🎨 Mga filter ng video
+• Ino-on at ino-off ng Shift + F ang mga filter (mapapalitan ang key). Pinagsasama-sama ang blur, brightness, contrast, grayscale, hue (ayon sa kulay mula sa palette), invert, saturation, sepia at flip.
+• Maaaring itakda ang mga setting para sa lahat ng site o hiwalay para sa isang site (button na “+ Site”).
+• Mga template: i-save ang kasalukuyang mga setting, pagkatapos ay i-click ang template para ilapat ito sa napiling saklaw. Maaaring i-drag, palitan ng pangalan at palitan ng icon (emoji o larawan) ang mga template.
+
+Gawing iyo
+• Sa tab na “Mga key”, i-click ang field at pagkatapos ay ang key na gusto mo (o button ng mouse).
+• Alisin ang bind: i-click ang field at pagkatapos ay Esc (o Delete / Backspace).
+• Baguhin ang kulay, opacity, laki ng font at posisyon ng mga indicator sa screen.
+• TTF, OTF, WOFF o WOFF2, hanggang 2 MB. Ina-apply ang font sa menu na ito at sa mga badge sa page.
+• Blacklist: i-off ang anumang isang feature sa anumang site.
+• 💾 Backup: sa tab na “Pangkalahatan” maaaring i-export ang lahat ng setting sa file at i-import ulit. Pinapalitan ng import ang kasalukuyang mga setting.
+• 180 wika
+• May paghahanap sa listahan.
+
+Privacy
+Ganap na gumagana ang Overclock sa iyong browser. Hindi ito nangongolekta, nagpapadala o nagbebenta ng anumang data. Ang tanging pahintulot na ginagamit nito ay ang “storage”, para i-save ang iyong mga setting.
+
+Day_Fanton

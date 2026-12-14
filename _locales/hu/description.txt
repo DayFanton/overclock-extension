@@ -1,0 +1,54 @@
+Sebesség, hangerő, ismétlés, visszafelé lejátszás és szűrők bármilyen videóhoz.
+
+Az Overclock teljes irányítást ad a videó és a hang felett bármely weboldalon: YouTube, Facebook, Telegram Web, anime- és filmoldalak, élő közvetítések és bármilyen más HTML5-lejátszó.
+
+⚡ Sebesség szabályozása
+• Ctrl + egérgörgő: a kurzor alatti videó sebességének folyamatos módosítása.
+• Ctrl + bal kattintás: a sebesség visszaállítása a beállításokban megadott értékre (alapértelmezés: 1.0x).
+• Ctrl + Shift + számok: tetszőleges sebesség közvetlen beírása (például 2.5x).
+• A sebességet minden weboldalnál külön megjegyzi.
+
+🔊 Hangerő és erősítés
+• Jobb egérgomb + görgő: tartsa nyomva a gombot a lejátszó fölött (teljes képernyőn is), és görgessen: felfelé hangosabb, lefelé halkabb.
+• Shift + ↑ / ↓: ugyanez billentyűzetről.
+• Az „Általános” lap csúszkája 300%-ig erősíti a hangot, és megjegyzi az értéket az aktuális webhelyhez.
+
+⏩ Tekerés
+• J / L: gyors tekerés vissza / előre a megadott másodpercekkel.
+• < / > (vessző / pont): képkockánkénti léptetés vissza és előre.
+• 0-9: ugrás a videó adott %-ára (0 = 0%, 5 = 50%, 9 = 90%).
+• Tartsa lenyomva az ALT billentyűt, és nyomjon meg egy számot az időkód beírásának megkezdéséhez. Ezután az ALT elengedhető.
+• Ctrl + Z: az ugrás visszavonása, ha közvetlenül utána nyomja meg. A billentyűkombináció és a visszavonási idő a „Billentyűk” lapon módosítható.
+
+🔁 Szakaszismétlés
+• Az „Általános” lap gombja vagy a G billentyű (módosítható) megnyitja a panelt a videó bal alsó részén.
+• A kezdet és a vég időkóddal adható meg (1:23, 83, 1:02:03, tizedek is megengedettek: 1:23.5) vagy egérrel a mini idővonalon: húzza végig az idővonalat a szakasz kijelöléséhez, vagy mozgassa a széleit és magát a szakaszt.
+• Amíg a „Szakasz ismétlése” be van pipálva, a videó a szakasz végén visszaugrik az elejére. Az X bezárja a panelt, és leállítja az ismétlést.
+
+↩ Folytatás a megállás helyéről
+• A bővítmény megjegyzi, hol állította meg a videót. Amikor újra megnyitja, bal alul megjelenik a „Folytatás” címke. A beállított másodpercek után magától eltűnik, vagy az X-szel zárható be.
+• Csak az egy percnél hosszabb videókat jegyzi meg, az élő adásokat nem.
+
+◀◀ Visszafelé játszás
+• R vagy a „Videó lejátszása visszafelé” pipa az „Általános” lapon: a videó és a hang ellenkező irányban megy az Ön sebességével. Újbóli megnyomásra kikapcsol, és a videó előrefelé játszik tovább.
+• Ez kísérleti funkció: a böngésző nem tud visszafelé játszani, ezért a videót rövid darabokban rögzíti, és fordítva játssza le. Indulás előtt körülbelül egy másodperc szünet kell, a kép kissé lágyabb az eredetinél, az 1×-től eltérő sebességnél a hang magassága változik, mint a magnószalagon, a webhely által védett videóknál pedig a funkció nem érhető el.
+
+🎨 Videószűrők
+• A Shift + F be- és kikapcsolja a szűrőket (a billentyű módosítható). Az elmosás, fényerő, kontraszt, szürkeárnyalat, árnyalat (a paletta színe szerint), invertálás, telítettség, szépia és tükrözés egymásra rakódik.
+• A beállítások megadhatók minden webhelyre, vagy külön egy webhelyre („+ Webhely” gomb).
+• Sablonok: mentse el a jelenlegi beállításokat, majd kattintson egy sablonra, hogy alkalmazza a kiválasztott hatókörre. A sablonok húzhatók, átnevezhetők, és ikonjuk is módosítható (emodzsi vagy kép).
+
+Alakítsd a magadévá
+• A „Billentyűk” lapon kattintson a mezőre, majd a kívánt billentyűre (vagy egérgombra).
+• Hozzárendelés törlése: kattintson a mezőre, majd nyomjon Esc (vagy Delete / Backspace) billentyűt.
+• Módosítsd a képernyőn megjelenő kijelzők színét, átlátszóságát, betűméretét és helyét.
+• TTF, OTF, WOFF vagy WOFF2, legfeljebb 2 MB. A betűtípus erre a menüre és az oldalon megjelenő címkékre érvényes.
+• Feketelista: kapcsolj ki bármely egyes funkciót bármely oldalon.
+• 💾 Biztonsági mentés: az „Általános” lapon az összes beállítás fájlba exportálható és visszatölthető. Az importálás lecseréli a jelenlegi beállításokat.
+• 180 nyelv
+• A listában kereső is van.
+
+Adatvédelem
+Az Overclock teljes egészében a böngésződben működik. Nem gyűjt, nem küld és nem ad el semmilyen adatot. Az egyetlen használt engedély a „storage”, a beállítások mentéséhez.
+
+Day_Fanton

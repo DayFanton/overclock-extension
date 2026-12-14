@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "ለማንኛውም ቪዲዮ ፍጥነት፣ ድምፅ፣ ድግግሞሽ፣ ወደ ኋላ ማጫወት እና ማጣሪያዎች።",
+    "description": "Short description (max 132 characters)"
+  }
+}

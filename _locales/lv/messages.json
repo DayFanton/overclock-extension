@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Ātrums, skaļums, cilpa, atskaņošana atpakaļ un filtri jebkuram video.",
+    "description": "Short description (max 132 characters)"
+  }
+}

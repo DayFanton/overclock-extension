@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "எந்த வீடியோவுக்கும் வேகம், ஒலி, லூப், பின்னோக்கி இயக்கம், வடிகட்டிகள்.",
+    "description": "Short description (max 132 characters)"
+  }
+}

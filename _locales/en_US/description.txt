@@ -1,0 +1,54 @@
+Control video speed up to 16×, boost volume to 300%, loop, reverse, filters and hotkeys on any site.
+
+Overclock gives you full control over video and audio on any website: YouTube, Twitch, Telegram Web, anime and movie sites, streams, and any other HTML5 player.
+
+⚡ Speed control
+• Ctrl + Mouse wheel: smoothly change the speed of the video under the cursor.
+• Ctrl + left click: reset the speed to the value from settings (1.0x by default).
+• Ctrl + Shift + digits: type any speed directly (for example, 2.5x).
+• Speed is remembered separately for each site.
+
+🔊 Volume and boost
+• Right mouse button + wheel: hold the button over the player (including in fullscreen) and spin the wheel: up is louder, down is quieter.
+• Shift + ↑ / ↓: the same from the keyboard.
+• The slider on the “General” tab boosts the sound up to 300% and remembers the value for the current site.
+
+⏩ Rewind
+• J / L: quick rewind / fast-forward by the set number of seconds.
+• < / > (Comma / Period): frame-by-frame step back and forward.
+• 0-9: jump to % of the video (0 = 0%, 5 = 50%, 9 = 90%).
+• Hold ALT and press a digit to start entering a timecode. After that you can release ALT.
+• Ctrl + Z: undo a seek if pressed right after it. The shortcut and the undo time are changed on the “Hotkeys” tab.
+
+🔁 Segment loop
+• The button on the “General” tab or the G key (can be changed) opens a panel at the bottom left of the video.
+• Start and end are set with timecodes (1:23, 83, 1:02:03, tenths are allowed: 1:23.5) or with the mouse on the mini timeline: drag along the timeline to select a segment, or move its edges and the segment itself.
+• While “Repeat segment” is checked, the video jumps back to the start of the segment when it reaches the end. The X button closes the panel and stops the loop.
+
+↩ Resume where you stopped
+• The extension remembers where you stopped a video. When you open it again, a “Resume” badge appears at the bottom left. It hides on its own after the set number of seconds, or with the X button.
+• Only videos longer than a minute are remembered; live streams are not remembered.
+
+◀◀ Reverse (video backwards)
+• R or the “Play video backwards” checkbox on the “General” tab: video and sound play in the opposite direction at your speed. Pressing it again turns reverse off, and the video keeps playing forward.
+• This is an experiment: the browser cannot play backwards, so the video is recorded in short chunks and played in reverse.
+
+🎨 Video filters
+• Shift + F turns filters on and off (the key can be changed). Blur, brightness, contrast, grayscale, hue (by a color from the palette), invert, saturation, sepia and flip stack on top of each other.
+• Settings can be set for all sites or separately for one site (the “+ Site” button).
+• Templates: save the current settings, then click a template to apply it to the selected scope. Templates can be dragged, renamed and given an icon (emoji or image).
+
+Make it yours
+• On the “Hotkeys” tab, click a field and then the key you want (or a mouse button).
+• Remove a bind: click the field and then Esc (or Delete / Backspace).
+• Change colors, opacity, font size and position of the on-screen badges.
+• TTF, OTF, WOFF or WOFF2, up to 2 MB. The font is applied to this menu and to the badges on the page.
+• Blacklist: turn off any single feature on any site.
+• 💾 Backup: on the “General” tab you can export all settings to a file and load them back. Import replaces the current settings.
+• 180 languages
+• The list has a search. The “Hide some languages” button removes unneeded languages from the main list: they move to the “Hidden languages” tab, where you can still switch to them or return them to the main list.
+
+Privacy
+Overclock works entirely in your browser. It does not collect, send or sell any data. The only permission it uses is “storage”, to save your settings.
+
+Day_Fanton

@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Greitis, garsas, ciklas, atkūrimas atgal ir filtrai bet kuriam vaizdo įrašui.",
+    "description": "Short description (max 132 characters)"
+  }
+}

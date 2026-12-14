@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Brzina, glasnoća, petlja, reprodukcija unatrag i filtri za svaki videozapis.",
+    "description": "Short description (max 132 characters)"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Rýchlosť, hlasitosť, slučka, prehrávanie pozadu a filtre pre každé video.",
+    "description": "Short description (max 132 characters)"
+  }
+}

@@ -1,0 +1,54 @@
+Viteză, volum, buclă, redare inversă și filtre pentru orice videoclip.
+
+Overclock îți oferă control complet asupra videoclipurilor și sunetului pe orice site: YouTube, TikTok, Telegram Web, site-uri de anime și filme, transmisiuni și orice alt player HTML5.
+
+⚡ Controlul vitezei
+• Ctrl + rotița mouse-ului: modifică lin viteza videoclipului de sub cursor.
+• Ctrl + clic stânga: resetează viteza la valoarea din setări (implicit 1.0x).
+• Ctrl + Shift + cifre: introducere directă a oricărei viteze (de exemplu 2.5x).
+• Viteza este reținută separat pentru fiecare site.
+
+🔊 Volum și amplificare
+• Clic dreapta al mouse-ului + rotița: ține apăsat butonul deasupra playerului (inclusiv în modul ecran complet) și derulează rotița: în sus mai tare, în jos mai încet.
+• Shift + ↑ / ↓: același lucru de la tastatură.
+• Glisorul din fila «General» amplifică sunetul până la 300% și reține valoarea pentru site-ul curent.
+
+⏩ Derulare
+• J / L: derulare rapidă înapoi / înainte, cu secundele setate.
+• < / > (Virgulă / Punct): derulare cadru cu cadru înapoi și înainte.
+• 0-9: salt la % din videoclip (0 = 0%, 5 = 50%, 9 = 90%).
+• Ține apăsat ALT și apasă o cifră ca să începi introducerea codului de timp. Apoi poți elibera ALT.
+• Ctrl + Z: anulează derularea, dacă este apăsat imediat după aceasta. Combinația și timpul de anulare se schimbă în fila «Taste».
+
+🔁 Repetare segment
+• Butonul din fila «General» sau tasta G (se poate schimba) deschide panoul din stânga jos al videoclipului.
+• Începutul și sfârșitul se stabilesc cu coduri de timp (1:23, 83, 1:02:03, se pot folosi și zecimi: 1:23.5) sau cu mouse-ul pe mini-scală: trage pe scală ca să selectezi un segment sau mută marginile lui ori segmentul în sine.
+• Cât timp bifa «Repetă segmentul» este activă, videoclipul revine la începutul segmentului când ajunge la sfârșitul lui. Crucea închide panoul și oprește repetarea.
+
+↩ Revenire la locul opririi
+• Extensia reține unde ai oprit videoclipul. Când îl deschizi din nou, jos în stânga apare eticheta «Revino». Se ascunde singură după numărul de secunde setat sau la apăsarea crucii.
+• Sunt reținute doar videoclipurile mai lungi de un minut; transmisiunile în direct nu sunt reținute.
+
+◀◀ Reversare (videoclip înapoi)
+• R sau bifa «Redă videoclipul înapoi» din fila «General»: videoclipul și sunetul merg în sens invers, cu viteza ta. O nouă apăsare dezactivează reversarea, iar videoclipul continuă să meargă înainte.
+• Este o funcție experimentală: browserul nu poate reda înapoi, așa că videoclipul este înregistrat în bucăți scurte și redat invers.
+
+🎨 Filtre video
+• Shift + F activează și dezactivează filtrele (tasta se poate schimba). Estomparea, luminozitatea, contrastul, nuanțele de gri, nuanța (după culoarea din paletă), inversarea, saturația, sepia și oglindirea se suprapun.
+• Setările pot fi făcute pentru toate site-urile sau separat pentru un site (butonul «+ Site»).
+• Șabloane: salvează setările curente, apoi apasă pe un șablon ca să-l aplici la zona selectată. Șabloanele pot fi trase, redenumite și li se poate schimba pictograma (emoji sau imagine).
+
+Personalizează-l
+• În fila «Taste» apasă pe câmp și apoi pe tasta dorită (sau pe butonul mouse-ului).
+• Elimină legătura: apasă pe câmp și apoi pe Esc (sau Delete / Backspace).
+• Schimbă culorile, opacitatea, dimensiunea fontului și poziția indicatoarelor de pe ecran.
+• TTF, OTF, WOFF sau WOFF2, până la 2 MB. Fontul se aplică acestui meniu și etichetelor de pe pagină.
+• Listă neagră: dezactivează orice funcție individuală pe orice site.
+• 💾 Copie de rezervă: în fila «General» poți exporta toate setările într-un fișier și le poți încărca înapoi. Importul înlocuiește setările curente.
+• 180 limbi
+• Lista are căutare. Butonul «Ascunde anumite limbi» scoate limbile inutile din lista generală: ele trec în fila «Limbi ascunse», unde poți să le folosești în continuare sau să le readuci în lista generală.
+
+Confidențialitate
+Overclock funcționează în întregime în browserul tău. Nu colectează, nu trimite și nu vinde date. Singura permisiune folosită este „storage”, pentru salvarea setărilor.
+
+Day_Fanton

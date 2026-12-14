@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Kasi, sauti, mzunguko, kucheza nyuma na vichujio kwa video yoyote.",
+    "description": "Short description (max 132 characters)"
+  }
+}

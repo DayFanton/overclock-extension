@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Her video için hız, ses, döngü, geri oynatma ve filtreler.",
+    "description": "Short description (max 132 characters)"
+  }
+}

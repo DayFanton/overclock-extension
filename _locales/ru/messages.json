@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Скорость видео до 16×, усиление звука до 300%, повтор отрезка, реверс, фильтры и горячие клавиши на любом сайте.",
+    "description": "Short description (max 132 characters)"
+  }
+}

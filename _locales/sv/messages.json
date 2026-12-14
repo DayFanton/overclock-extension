@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Hastighet, volym, slinga, bakåtuppspelning och filter för alla videor.",
+    "description": "Short description (max 132 characters)"
+  }
+}

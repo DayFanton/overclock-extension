@@ -1,0 +1,54 @@
+Ātrums, skaļums, cilpa, atskaņošana atpakaļ un filtri jebkuram video.
+
+Overclock sniedz pilnu kontroli pār video un skaņu jebkurā vietnē: YouTube, Facebook, Telegram Web, anime un filmu vietnēs, tiešraidēs un jebkurā citā HTML5 atskaņotājā.
+
+⚡ Ātruma vadība
+• Ctrl + peles ritenītis: vienmērīgi maina zem kursora esošā video ātrumu.
+• Ctrl + kreisais klikšķis: atiestata ātrumu uz vērtību no iestatījumiem (pēc noklusējuma 1.0x).
+• Ctrl + Shift + cipari: ievadiet jebkuru ātrumu tieši (piemēram, 2.5x).
+• Ātrums tiek atcerēts atsevišķi katrai vietnei.
+
+🔊 Skaļums un pastiprinājums
+• Peles labā poga + ritenītis: turiet pogu virs atskaņotāja (arī pilnekrāna režīmā) un grieziet ritenīti: uz augšu skaļāk, uz leju klusāk.
+• Shift + ↑ / ↓: tas pats no tastatūras.
+• Slīdnis cilnē „Vispārīgi“ pastiprina skaņu līdz 300 % un atceras vērtību pašreizējai vietnei.
+
+⏩ Attīšana
+• J / L: ātra attīšana / pārtīšana par iestatīto sekunžu skaitu.
+• < / > (komats / punkts): pāreja pa kadriem atpakaļ un uz priekšu.
+• 0-9: pāreja uz % no video (0 = 0 %, 5 = 50 %, 9 = 90 %).
+• Turiet nospiestu ALT un nospiediet ciparu, lai sāktu laikkoda ievadi. Pēc tam ALT var atlaist.
+• Ctrl + Z: atsauc pāreju, ja nospiests uzreiz pēc tās. Saīsni un atsaukšanas laiku maina cilnē „Taustiņi“.
+
+🔁 Fragmenta cilpa
+• Poga cilnē „Vispārīgi“ vai taustiņš G (to var mainīt) atver paneli video apakšējā kreisajā stūrī.
+• Sākumu un beigas iestata ar laikkodiem (1:23, 83, 1:02:03, atļautas desmitdaļas: 1:23.5) vai ar peli uz mini laika joslas: velciet pa joslu, lai atlasītu fragmentu, vai pārvietojiet tā malas un pašu fragmentu.
+• Kamēr ir atzīmēts „Atkārtot fragmentu“, video, sasniedzot beigas, atgriežas fragmenta sākumā. Poga X aizver paneli un aptur cilpu.
+
+↩ Turpināt no vietas, kur apstājāties
+• Paplašinājums atceras, kur apstājāties video. Kad to atverat vēlreiz, apakšā pa kreisi parādās nozīmīte „Turpināt“. Tā pati paslēpjas pēc iestatītā sekunžu skaita vai ar pogu X.
+• Tiek atcerēti tikai video, kas garāki par minūti; tiešraides netiek atcerētas.
+
+◀◀ Atpakaļgaita (video atpakaļgaitā)
+• R vai izvēles rūtiņa „Atskaņot video atpakaļgaitā“ cilnē „Vispārīgi“: video un skaņa tiek atskaņoti pretējā virzienā ar jūsu ātrumu. Nospiežot vēlreiz, atpakaļgaita izslēdzas un video turpina atskaņot uz priekšu.
+• Tas ir eksperiments: pārlūks nevar atskaņot atpakaļgaitā, tāpēc video tiek ierakstīts īsos gabalos un atskaņots pretējā secībā.
+
+🎨 Video filtri
+• Shift + F ieslēdz un izslēdz filtrus (taustiņu var mainīt). Izplūdums, spilgtums, kontrasts, pelēktoņi, nokrāsa (pēc krāsas no paletes), inversija, piesātinājums, sēpija un apvēršana uzslāņojas viens otram.
+• Iestatījumus var norādīt visām vietnēm vai atsevišķi vienai vietnei (poga „+ Vietne“). Vietnes pašas vērtībām ir prioritāte pār vispārīgajām. Melnā saraksta vietnēm filtrus izslēdz ar izvēles rūtiņu.
+• Veidnes: saglabājiet pašreizējos iestatījumus, pēc tam noklikšķiniet uz veidnes, lai to pielietotu izvēlētajam apjomam. Veidnes var vilkt, pārsaukt un piešķirt tām ikonu (emocijzīmi vai attēlu).
+
+Pielāgo sev
+• Cilnē „Taustiņi“ noklikšķiniet uz lauka un pēc tam uz vēlamā taustiņa (vai peles pogas).
+• Piešķīruma noņemšana: noklikšķiniet uz lauka un pēc tam nospiediet Esc (vai Delete / Backspace).
+• Maini ekrāna zīmju krāsas, caurspīdīgumu, fonta izmēru un pozīciju.
+• TTF, OTF, WOFF vai WOFF2, līdz 2 MB. Fonts tiek lietots šajā izvēlnē un nozīmītēm lapā.
+• Melnais saraksts: izslēdz jebkuru atsevišķu funkciju jebkurā vietnē.
+• 💾 Dublējums: cilnē „Vispārīgi“ varat eksportēt visus iestatījumus failā un ielādēt tos atpakaļ. Imports aizstāj pašreizējos iestatījumus.
+• 180 valodas
+• Sarakstam ir meklēšana. Poga „Paslēpt dažas valodas“ noņem nevajadzīgās valodas no galvenā saraksta: tās pārvietojas uz cilni „Paslēptās valodas“, kur uz tām joprojām var pārslēgties vai atgriezt tās galvenajā sarakstā.
+
+Privātums
+Overclock darbojas pilnībā tavā pārlūkprogrammā. Tas neievāc, nesūta un nepārdod nekādus datus. Vienīgā izmantotā atļauja ir „storage”, lai saglabātu iestatījumus.
+
+Day_Fanton

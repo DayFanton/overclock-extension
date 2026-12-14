@@ -1,0 +1,1 @@
+Velocità, volume, loop, riproduzione inversa e filtri per ogni video.

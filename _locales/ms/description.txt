@@ -1,0 +1,54 @@
+Kelajuan, kelantangan, ulangan, main ke belakang dan penapis untuk mana-mana video.
+
+Overclock memberi anda kawalan penuh ke atas video dan audio di mana-mana laman web: YouTube, TikTok, Telegram Web, laman anime dan filem, siaran langsung dan sebarang pemain HTML5 yang lain.
+
+⚡ Kawalan kelajuan
+• Ctrl + roda tetikus: menukar kelajuan video di bawah kursor dengan lancar.
+• Ctrl + klik kiri: menetapkan semula kelajuan kepada nilai daripada tetapan (1.0x secara lalai).
+• Ctrl + Shift + digit: taip sebarang kelajuan secara terus (contohnya 2.5x).
+• Kelajuan diingati secara berasingan untuk setiap laman.
+
+🔊 Kelantangan dan penguat
+• Butang kanan tetikus + roda: tahan butang di atas pemain (termasuk dalam skrin penuh) dan putar roda: ke atas lebih kuat, ke bawah lebih perlahan.
+• Shift + ↑ / ↓: sama sahaja daripada papan kekunci.
+• Peluncur pada tab “Umum” menguatkan bunyi sehingga 300% dan mengingati nilai untuk tapak semasa.
+
+⏩ Undur
+• J / L: undur / maju laju pantas mengikut bilangan saat yang ditetapkan.
+• < / > (Koma / Titik): langkah bingkai demi bingkai ke belakang dan ke hadapan.
+• 0-9: lompat ke % video (0 = 0%, 5 = 50%, 9 = 90%).
+• Tahan ALT dan tekan digit untuk mula memasukkan kod masa. Selepas itu anda boleh melepaskan ALT.
+• Ctrl + Z: buat asal lompatan jika ditekan sejurus selepasnya. Pintasan dan masa buat asal ditukar pada tab “Kekunci pintas”.
+
+🔁 Ulang segmen
+• Butang pada tab “Umum” atau kekunci G (boleh diubah) membuka panel di bahagian bawah kiri video.
+• Mula dan tamat ditetapkan dengan kod masa (1:23, 83, 1:02:03, persepuluh saat dibenarkan: 1:23.5) atau dengan tetikus pada garis masa mini: seret di sepanjang garis masa untuk memilih segmen, atau alihkan tepi dan segmen itu sendiri.
+• Selagi “Ulang segmen” ditandakan, video melompat kembali ke permulaan segmen apabila sampai ke penghujung. Butang X menutup panel dan menghentikan ulangan.
+
+↩ Sambung dari tempat berhenti
+• Sambungan mengingati tempat anda berhenti dalam video. Apabila anda membukanya semula, lencana “Sambung” muncul di bahagian bawah kiri. Ia hilang sendiri selepas bilangan saat yang ditetapkan, atau dengan butang X.
+• Hanya video yang lebih panjang daripada satu minit diingati; siaran langsung tidak diingati.
+
+◀◀ Terbalik (video ke belakang)
+• R atau kotak semak “Main video ke belakang” pada tab “Umum”: video dan bunyi dimainkan ke arah bertentangan pada kelajuan anda. Menekannya sekali lagi mematikan mod terbalik, dan video diteruskan ke hadapan.
+• Ini ialah eksperimen: pelayar tidak boleh bermain ke belakang, jadi video dirakam dalam ketulan pendek dan dimainkan secara terbalik.
+
+🎨 Penapis video
+• Shift + F menghidupkan dan mematikan penapis (kekunci boleh diubah). Kabur, kecerahan, kontras, skala kelabu, rona (mengikut warna daripada palet), songsang, ketepuan, sepia dan terbalik disusun bertindih.
+• Tetapan boleh ditetapkan untuk semua tapak atau secara berasingan untuk satu tapak (butang “+ Tapak”).
+• Templat: simpan tetapan semasa, kemudian klik templat untuk menggunakannya pada skop yang dipilih. Templat boleh diseret, dinamakan semula dan diberi ikon (emoji atau imej).
+
+Sesuaikan mengikut citarasa anda
+• Pada tab “Kekunci pintas”, klik medan dan kemudian kekunci yang anda mahu (atau butang tetikus).
+• Mengalih keluar pengikatan: klik medan dan kemudian Esc (atau Delete / Backspace).
+• Tukar warna, kelegapan, saiz fon dan kedudukan penunjuk pada skrin.
+• TTF, OTF, WOFF atau WOFF2, sehingga 2 MB. Fon digunakan pada menu ini dan pada lencana di halaman.
+• Senarai hitam: matikan mana-mana ciri tertentu pada mana-mana laman.
+• 💾 Sandaran: pada tab “Umum” anda boleh mengeksport semua tetapan ke fail dan memuatkannya semula. Import menggantikan tetapan semasa.
+• 180 bahasa
+• Senarai mempunyai carian.
+
+Privasi
+Overclock berfungsi sepenuhnya dalam pelayar anda. Ia tidak mengumpul, menghantar atau menjual sebarang data. Satu-satunya kebenaran yang digunakan ialah “storage”, untuk menyimpan tetapan anda.
+
+Day_Fanton

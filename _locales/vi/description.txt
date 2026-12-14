@@ -1,0 +1,54 @@
+Tốc độ, âm lượng, lặp đoạn, phát ngược và bộ lọc cho mọi video.
+
+Overclock giúp bạn kiểm soát hoàn toàn video và âm thanh trên mọi trang web: YouTube, Facebook, Telegram Web, trang anime và phim, luồng phát trực tiếp và mọi trình phát HTML5 khác.
+
+⚡ Điều khiển tốc độ
+• Ctrl + Con lăn chuột: thay đổi mượt mà tốc độ của video dưới con trỏ.
+• Ctrl + chuột trái: đặt lại tốc độ về giá trị trong cài đặt (mặc định 1.0x).
+• Ctrl + Shift + phím số: nhập trực tiếp tốc độ bất kỳ (ví dụ 2.5x).
+• Tốc độ được ghi nhớ riêng cho từng trang web.
+
+🔊 Âm lượng và khuếch đại
+• Nút chuột phải + con lăn: giữ nút trên trình phát (kể cả ở chế độ toàn màn hình) và cuộn con lăn: lên là tăng, xuống là giảm.
+• Shift + ↑ / ↓: tương tự nhưng bằng bàn phím.
+• Thanh trượt ở tab “Chung” khuếch đại âm thanh đến 300% và ghi nhớ giá trị cho trang web hiện tại.
+
+⏩ Tua
+• J / L: tua nhanh lùi / tới theo số giây đã đặt.
+• < / > (Dấu phẩy / Dấu chấm): tua từng khung hình lùi và tới.
+• 0-9: chuyển đến % video (0 = 0%, 5 = 50%, 9 = 90%).
+• Giữ ALT và nhấn một phím số để bắt đầu nhập mốc thời gian. Sau đó có thể thả ALT.
+• Ctrl + Z: hoàn tác việc tua nếu nhấn ngay sau đó. Tổ hợp phím và thời gian hoàn tác được đổi ở tab “Phím tắt”.
+
+🔁 Lặp đoạn
+• Nút ở tab “Chung” hoặc phím G (có thể đổi) sẽ mở bảng điều khiển ở góc dưới bên trái video.
+• Điểm bắt đầu và kết thúc được đặt bằng mốc thời gian (1:23, 83, 1:02:03, có thể kèm phần mười giây: 1:23.5) hoặc bằng chuột trên thanh mini: kéo trên thanh để chọn đoạn, hoặc kéo hai đầu và cả đoạn.
+• Khi ô “Lặp lại đoạn” còn được đánh dấu, đến cuối đoạn video sẽ quay về đầu đoạn. Nút đóng sẽ đóng bảng và dừng việc lặp.
+
+↩ Quay lại vị trí đã dừng
+• Tiện ích ghi nhớ nơi bạn đã dừng video. Khi bạn mở lại video, nhãn “Quay lại” sẽ xuất hiện ở góc dưới bên trái. Nhãn tự ẩn sau số giây đã đặt hoặc khi bạn nhấn nút đóng.
+• Chỉ ghi nhớ video dài hơn một phút, video phát trực tiếp thì không được ghi nhớ.
+
+◀◀ Phát ngược (video chạy lùi)
+• R hoặc ô “Phát video ngược” ở tab “Chung”: video và âm thanh chạy theo chiều ngược lại với tốc độ của bạn. Nhấn lần nữa sẽ tắt phát ngược và video tiếp tục phát xuôi.
+• Đây là tính năng thử nghiệm: trình duyệt không thể phát ngược, nên video được ghi thành các đoạn ngắn rồi phát theo chiều ngược lại.
+
+🎨 Bộ lọc video
+• Shift + F bật và tắt bộ lọc (có thể đổi phím). Làm mờ, độ sáng, độ tương phản, thang độ xám, sắc độ (theo màu từ bảng màu), đảo màu, độ bão hòa, sepia và lật hình có thể chồng lên nhau.
+• Có thể đặt cài đặt cho tất cả trang web hoặc riêng cho từng trang web (nút “+ Trang web”).
+• Mẫu: lưu cài đặt hiện tại, rồi nhấp vào mẫu để áp dụng cho phạm vi đã chọn. Có thể kéo mẫu để sắp xếp, đổi tên và đổi biểu tượng (emoji hoặc ảnh).
+
+Tùy biến theo ý bạn
+• Ở tab “Phím tắt”, nhấp vào ô rồi nhấn phím mong muốn (hoặc nút chuột).
+• Bỏ phím gán: nhấp vào ô rồi nhấn Esc (hoặc Delete / Backspace).
+• Thay đổi màu sắc, độ trong suốt, cỡ chữ và vị trí của các nhãn trên màn hình.
+• TTF, OTF, WOFF hoặc WOFF2, tối đa 2 MB. Phông chữ được áp dụng cho menu này và các nhãn trên trang.
+• Danh sách chặn: tắt bất kỳ tính năng riêng lẻ nào trên bất kỳ trang web nào.
+• 💾 Sao lưu: ở tab “Chung”, bạn có thể xuất toàn bộ cài đặt ra tệp và nhập lại. Việc nhập sẽ thay thế cài đặt hiện tại.
+• 180 ngôn ngữ
+• Danh sách có ô tìm kiếm. Nút “Ẩn một số ngôn ngữ” bỏ những ngôn ngữ không cần khỏi danh sách chung: chúng chuyển sang tab “Ngôn ngữ đã ẩn”, nơi bạn vẫn có thể chuyển sang chúng hoặc đưa lại vào danh sách chung.
+
+Quyền riêng tư
+Overclock hoạt động hoàn toàn trong trình duyệt của bạn. Tiện ích không thu thập, gửi hay bán bất kỳ dữ liệu nào. Quyền duy nhất được dùng là “storage” để lưu cài đặt của bạn.
+
+Day_Fanton

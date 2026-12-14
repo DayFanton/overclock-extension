@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "ഏത് വീഡിയോയ്ക്കും വേഗത, വോളിയം, ലൂപ്പ്, റിവേഴ്സ് പ്ലേ, ഫിൽട്ടറുകൾ.",
+    "description": "Short description (max 132 characters)"
+  }
+}

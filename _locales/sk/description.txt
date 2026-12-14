@@ -1,0 +1,54 @@
+Rýchlosť, hlasitosť, slučka, prehrávanie pozadu a filtre pre každé video.
+
+Overclock vám dáva plnú kontrolu nad videom a zvukom na akomkoľvek webe: YouTube, Facebook, Telegram Web, anime a filmové weby, streamy a akýkoľvek iný prehrávač HTML5.
+
+⚡ Ovládanie rýchlosti
+• Ctrl + koliesko myši: plynule mení rýchlosť videa pod kurzorom.
+• Ctrl + ľavý klik: vráti rýchlosť na hodnotu z nastavení (predvolene 1.0x).
+• Ctrl + Shift + číslice: zadajte ľubovoľnú rýchlosť priamo (napríklad 2.5x).
+• Rýchlosť si pamätá osobitne pre každý web.
+
+🔊 Hlasitosť a zosilnenie
+• Pravé tlačidlo myši + koliesko: podržte tlačidlo nad prehrávačom (aj na celej obrazovke) a otáčajte kolieskom: nahor je hlasnejšie, nadol tichšie.
+• Shift + ↑ / ↓: to isté z klávesnice.
+• Posuvník na karte „Všeobecné“ zosilňuje zvuk až do 300 % a zapamätá si hodnotu pre aktuálnu stránku.
+
+⏩ Pretáčanie
+• J / L: rýchle pretočenie späť / dopredu o nastavený počet sekúnd.
+• < / > (čiarka / bodka): posun po jednej snímke späť a dopredu.
+• 0-9: skok na zvolené percento videa (0 = 0 %, 5 = 50 %, 9 = 90 %).
+• Podržte ALT a stlačením číslice začnite zadávať časový kód. Potom môžete ALT pustiť.
+• Ctrl + Z: vráti skok, ak ho stlačíte hneď po ňom. Skratku a čas na vrátenie možno zmeniť na karte „Klávesy“.
+
+🔁 Opakovanie úseku
+• Tlačidlo na karte „Všeobecné“ alebo kláves G (dá sa zmeniť) otvorí panel vľavo dole na videu.
+• Začiatok a koniec sa zadávajú časovými kódmi (1:23, 83, 1:02:03, povolené sú desatiny: 1:23.5) alebo myšou na miniatúrnej časovej osi: ťahaním po osi vyberiete úsek, alebo posúvate jeho okraje a samotný úsek.
+• Kým je začiarknuté „Opakovať úsek“, video sa po dosiahnutí konca úseku vráti na jeho začiatok. Krížik zavrie panel a zastaví opakovanie.
+
+↩ Pokračovať tam, kde ste skončili
+• Rozšírenie si pamätá, kde ste video prestali pozerať. Keď ho otvoríte znova, vľavo dole sa zobrazí značka „Pokračovať“. Sama zmizne po nastavenom počte sekúnd alebo po kliknutí na krížik.
+• Zapamätávajú sa iba videá dlhšie ako minúta; živé prenosy sa nezapamätávajú.
+
+◀◀ Prehrávanie odzadu (video dozadu)
+• R alebo políčko „Prehrať video odzadu“ na karte „Všeobecné“: video aj zvuk idú opačným smerom vašou rýchlosťou. Ďalšie stlačenie prehrávanie odzadu vypne a video pokračuje dopredu.
+• Ide o experiment: prehliadač nevie prehrávať dozadu, preto sa video nahráva po krátkych kúskoch a prehráva sa v opačnom poradí.
+
+🎨 Filtre videa
+• Shift + F zapína a vypína filtre (kláves možno zmeniť). Rozostrenie, jas, kontrast, odtiene sivej, odtieň (podľa farby z palety), inverzia, sýtosť, sépia a prevrátenie sa vrstvia na seba.
+• Nastavenia možno určiť pre všetky stránky alebo samostatne pre jednu stránku (tlačidlo „+ Stránka“). Vlastné hodnoty stránky majú prednosť pred všeobecnými. Pre stránky v zozname vylúčených sa filtre vypínajú začiarkavacím políčkom.
+• Šablóny: uložte aktuálne nastavenia a kliknutím na šablónu ju použite pre vybranú oblasť. Šablóny možno presúvať, premenovať a meniť im ikonu (emoji alebo obrázok).
+
+Prispôsobte si ho
+• Na karte „Klávesy“ kliknite do poľa a potom na požadovaný kláves (alebo tlačidlo myši).
+• Zrušenie priradenia: kliknite do poľa a potom stlačte Esc (alebo Delete / Backspace).
+• Meňte farby, priehľadnosť, veľkosť písma a polohu štítkov na obrazovke.
+• TTF, OTF, WOFF alebo WOFF2, do 2 MB. Písmo sa používa v tejto ponuke a na značkách na stránke.
+• Čierna listina: vypnite ľubovoľnú funkciu na ľubovoľnom webe.
+• 💾 Záloha: na karte „Všeobecné“ môžete všetky nastavenia exportovať do súboru a načítať ich späť. Import nahradí aktuálne nastavenia.
+• 180 jazykov
+• Zoznam má vyhľadávanie. Tlačidlo „Skryť niektoré jazyky“ odstráni nepotrebné jazyky z hlavného zoznamu: presunú sa na kartu „Skryté jazyky“, kde sa na ne dá stále prepnúť alebo ich vrátiť do hlavného zoznamu.
+
+Súkromie
+Overclock funguje celý vo vašom prehliadači. Nezhromažďuje, neodosiela ani nepredáva žiadne údaje. Jediné využívané oprávnenie je „storage“ na uloženie vašich nastavení.
+
+Day_Fanton

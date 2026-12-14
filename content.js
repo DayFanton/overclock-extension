@@ -431,10 +431,44 @@
   let lastMouseX = 0;
   let lastMouseY = 0;
 
+  // Защита от случайных срабатываний, пока человек печатает в текстовом поле (чат, комментарий, поиск).
+  // Раньше хватало, чтобы курсор лежал над видео или голосовым сообщением, и обычные буквы
+  // (J, L, R, G, «о», «д», «к», «п», цифры, запятая, точка) уходили в плеер вместо поля.
+  // Теперь простая клавиша (без Ctrl / Alt / Cmd) в текстовом поле управляет плеером, только если сразу всё:
+  //   1) курсор над плеером;
+  //   2) человек сам обратился к плееру: двигал мышь или кликал в последние HOVER_INTENT_MS,
+  //      либо в последние HOVER_INTENT_MS уже сработала горячая клавиша (серия нажатий подряд);
+  //   3) в последние TYPING_GUARD_MS в поле ничего не печатали.
+  // Сочетания с Ctrl / Alt / Cmd работают как раньше: это не набор текста.
+  // Строже или мягче настраивается только этими двумя числами.
+  const TYPING_GUARD_MS = 3000;
+  const HOVER_INTENT_MS = 6000;
+  let lastTypingAt = -Infinity;          // последний ввод символа в текстовое поле
+  let lastPointerActivityAt = -Infinity; // последнее заметное движение или клик мыши
+  let lastHotkeyAt = -Infinity;          // последний раз, когда расширение забрало клавишу
+
   window.addEventListener('mousemove', (e) => {
+    // Дрожание руки или случайное касание тачпада во время печати за движение не считаем
+    if (e.isTrusted && Math.abs(e.clientX - lastMouseX) + Math.abs(e.clientY - lastMouseY) >= 4) {
+      lastPointerActivityAt = performance.now();
+    }
     lastMouseX = e.clientX;
     lastMouseY = e.clientY;
   }, { passive: true, capture: true });
+
+  window.addEventListener('mousedown', (e) => {
+    if (e.isTrusted) lastPointerActivityAt = performance.now();
+  }, { passive: true, capture: true });
+
+  // Человек печатает: настоящий ввод символа (не скрипт страницы). beforeinput ловит и редакторы,
+  // которые сами обрабатывают текст, compositionupdate нужен для ввода через IME
+  ['beforeinput', 'input', 'compositionupdate'].forEach((evt) => {
+    window.addEventListener(evt, (e) => {
+      if (!e.isTrusted) return;
+      const target = typeof e.composedPath === 'function' ? e.composedPath()[0] : e.target;
+      if (isTextEditingElement(target)) lastTypingAt = performance.now();
+    }, { passive: true, capture: true });
+  });
 
   function getAllMediaDeep(root = document) {
     let list = [];
@@ -3815,13 +3849,58 @@
     return matchesCombo(e, mod);
   }
 
+  // Элемент в фокусе с учётом теневого DOM: поле ввода может быть спрятано внутри веб-компонента
+  function getDeepActiveElement() {
+    let el = document.activeElement;
+    while (el && el.shadowRoot && el.shadowRoot.activeElement) el = el.shadowRoot.activeElement;
+    return el;
+  }
+
+  // Эти виды input текст не принимают (кнопки, флажки, ползунки)
+  const NON_TEXT_INPUT_TYPES = new Set(['button', 'checkbox', 'radio', 'range', 'submit', 'reset', 'image', 'file', 'color', 'hidden']);
+
+  // В элемент можно печатать текст
+  function isTextEditingElement(el) {
+    if (!el || el.nodeType !== 1) return false;
+    const tag = el.tagName;
+    if (tag === 'TEXTAREA') return true;
+    if (tag === 'INPUT') return !NON_TEXT_INPUT_TYPES.has((el.getAttribute('type') || 'text').toLowerCase());
+    if (el.isContentEditable) return true;
+    const role = el.getAttribute('role');
+    return role === 'textbox' || role === 'searchbox';
+  }
+
   function isInputFocused() {
-    const activeEl = document.activeElement;
+    const activeEl = getDeepActiveElement();
     if (!activeEl) return false;
-    return activeEl.tagName === 'INPUT' || 
-           activeEl.tagName === 'TEXTAREA' || 
-           activeEl.isContentEditable || 
+    return activeEl.tagName === 'INPUT' ||
+           isTextEditingElement(activeEl) ||
            activeEl.getAttribute('contenteditable') === 'true';
+  }
+
+  // true — клавишу оставляем странице: человек печатает, а не управляет плеером.
+  // Вызывается, только когда в фокусе поле ввода
+  function shouldIgnoreKeyWhileTyping(e) {
+    // Ввод через IME (китайский, японский, корейский): это всегда набор текста
+    if (e.isComposing || e.keyCode === 229) return true;
+
+    // Ctrl, Alt, Cmd дают сочетания, а не текст. Исключение AltGr: на многих раскладках он сообщает
+    // Ctrl + Alt сразу, но им именно печатают символы
+    const altGraph = typeof e.getModifierState === 'function' && e.getModifierState('AltGraph');
+    if ((e.ctrlKey || e.altKey || e.metaKey) && !altGraph) return false;
+
+    // Курсор должен быть над плеером
+    if (!isHoveringMediaOrPlayer()) return true;
+
+    // Ползунок или флажок: печатать туда нельзя, достаточно того, что курсор над плеером
+    if (!isTextEditingElement(getDeepActiveElement())) return false;
+
+    // Только что печатали: курсор над плеером тут случайность
+    const now = performance.now();
+    if (now - lastTypingAt < TYPING_GUARD_MS) return true;
+
+    // Человек недавно сам обратился к плееру (мышь или предыдущая горячая клавиша)?
+    return now - Math.max(lastPointerActivityAt, lastHotkeyAt) > HOVER_INTENT_MS;
   }
 
   // Конец набора скорости. Сначала снимаем режим, чтобы клавиши сразу вернулись к обычным действиям,
@@ -3995,18 +4074,17 @@
     }
   }, true);
 
-  window.addEventListener('keydown', (e) => {
+  function onHotkeyKeydown(e) {
     const media = getActiveMedia();
     if (!media) return;
 
     // Печатаем в панели повтора (таймкоды): горячие клавиши расширения не трогаем
     if (loopPanel && loopPanel.el.contains(document.activeElement)) return;
 
-    if (isInputFocused()) {
-      const hasModifier = e.ctrlKey || e.altKey || e.metaKey;
-      if (!hasModifier && !isHoveringMediaOrPlayer()) {
-        return;
-      }
+    // Идёт набор скорости или таймкода (его начали сочетанием с Ctrl / Alt): следующие цифры принадлежат ему
+    const inputSessionActive = isDirectInputActive || isTimecodeInputActive;
+    if (!inputSessionActive && isInputFocused() && shouldIgnoreKeyWhileTyping(e)) {
+      return;
     }
 
     // Идёт набор скорости (на экране плашка «Ввод: …x»). Пока он идёт, цифры и точка принадлежат вводу
@@ -4275,5 +4353,13 @@
       }
       return;
     }
+  }
+
+  window.addEventListener('keydown', (e) => {
+    const wasPrevented = e.defaultPrevented;
+    onHotkeyKeydown(e);
+    // Расширение забрало клавишу: человек сейчас управляет плеером, и серии нажатий подряд
+    // (скорость, перемотка) не нужно каждый раз сопровождать движением мыши
+    if (!wasPrevented && e.defaultPrevented) lastHotkeyAt = performance.now();
   }, true);
 })();

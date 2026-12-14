@@ -1,0 +1,54 @@
+Hitrost, glasnost, zanka, predvajanje nazaj in filtri za vsak videoposnetek.
+
+Overclock vam daje popoln nadzor nad videom in zvokom na kateri koli strani: YouTube, Facebook, Telegram Web, strani z animeji in filmi, pretoki in kateri koli drug predvajalnik HTML5.
+
+⚡ Upravljanje hitrosti
+• Ctrl + kolesce miške: gladko spreminja hitrost videoposnetka pod kazalcem.
+• Ctrl + levi klik: ponastavi hitrost na vrednost iz nastavitev (privzeto 1.0x).
+• Ctrl + Shift + številke: neposredno vnesite poljubno hitrost (na primer 2.5x).
+• Hitrost se pomni ločeno za vsako stran.
+
+🔊 Glasnost in ojačanje
+• Desni gumb miške + kolesce: držite gumb nad predvajalnikom (tudi v celozaslonskem načinu) in vrtite kolesce: gor je glasneje, dol je tišje.
+• Shift + ↑ / ↓: isto s tipkovnice.
+• Drsnik v zavihku »Splošno« ojači zvok do 300 % in si zapomni vrednost za trenutno spletno mesto.
+
+⏩ Previjanje
+• J / L: hitro previjanje nazaj / naprej za nastavljeno število sekund.
+• < / > (vejica / pika): korak sličico za sličico nazaj in naprej.
+• 0-9: skok na % videoposnetka (0 = 0 %, 5 = 50 %, 9 = 90 %).
+• Držite ALT in pritisnite številko, da začnete vnos časovne kode. Nato lahko spustite ALT.
+• Ctrl + Z: razveljavi skok, če ga pritisnete takoj po njem. Bližnjico in čas za razveljavitev spremenite v zavihku »Bližnjice«.
+
+🔁 Ponavljanje odseka
+• Gumb v zavihku »Splošno« ali tipka G (jo je mogoče spremeniti) odpre ploščo spodaj levo na videoposnetku.
+• Začetek in konec določite s časovnimi kodami (1:23, 83, 1:02:03, dovoljene so tudi desetinke: 1:23.5) ali z miško na majhni časovnici: povlecite po časovnici, da izberete odsek, ali premikajte njegova roba in sam odsek.
+• Dokler je »Ponavljaj odsek« označeno, se videoposnetek ob doseženem koncu vrne na začetek odseka. Gumb X zapre ploščo in ustavi ponavljanje.
+
+↩ Nadaljevanje od mesta, kjer ste končali
+• Razširitev si zapomni, kje ste končali z ogledom videoposnetka. Ko ga znova odprete, se spodaj levo prikaže značka »Nadaljuj«. Sama izgine po nastavljenem številu sekund ali z gumbom X.
+• Zapomnijo se samo videoposnetki, daljši od ene minute; prenosi v živo se ne zapomnijo.
+
+◀◀ Reverse (video nazaj)
+• R ali polje »Predvajaj videoposnetek nazaj« v zavihku »Splošno«: videoposnetek in zvok se predvajata v nasprotni smeri z vašo hitrostjo. Ponoven pritisk izklopi reverse in videoposnetek se nadaljuje naprej.
+• To je poskus: brskalnik ne more predvajati nazaj, zato se videoposnetek snema v kratkih kosih in predvaja obrnjen.
+
+🎨 Video filtri
+• Shift + F vklopi in izklopi filtre (tipko je mogoče spremeniti). Zameglitev, svetlost, kontrast, sivine, odtenek (z barvo iz palete), obrnitev, nasičenost, sepija in zrcaljenje se kopičijo.
+• Nastavitve lahko določite za vsa spletna mesta ali ločeno za eno spletno mesto (gumb »+ Spletno mesto«).
+• Predloge: shranite trenutne nastavitve, nato kliknite predlogo, da jo uporabite za izbrani obseg. Predloge lahko povlečete, preimenujete in jim dodelite ikono (emoji ali sliko).
+
+Prilagodite po svoje
+• V zavihku »Bližnjice« kliknite polje in nato želeno tipko (ali gumb miške).
+• Odstranitev dodelitve: kliknite polje in nato pritisnite Esc (ali Delete / Backspace).
+• Spreminjajte barve, prosojnost, velikost pisave in položaj oznak na zaslonu.
+• TTF, OTF, WOFF ali WOFF2, do 2 MB. Pisava se uporabi v tem meniju in na značkah na strani.
+• Črni seznam: izklopite katero koli funkcijo na kateri koli strani.
+• 💾 Varnostna kopija: v zavihku »Splošno« lahko vse nastavitve izvozite v datoteko in jih znova naložite. Uvoz zamenja trenutne nastavitve.
+• 180 jezikov
+• Seznam ima iskanje. Gumb »Skrij nekatere jezike« odstrani nepotrebne jezike z glavnega seznama: preselijo se v zavihek »Skriti jeziki«, kjer lahko še vedno preklopite nanje ali jih vrnete na glavni seznam.
+
+Zasebnost
+Overclock deluje v celoti v vašem brskalniku. Ne zbira, ne pošilja in ne prodaja nobenih podatkov. Edino dovoljenje, ki ga uporablja, je »storage« za shranjevanje nastavitev.
+
+Day_Fanton

@@ -1,0 +1,54 @@
+Hastighet, volym, slinga, bakåtuppspelning och filter för alla videor.
+
+Overclock ger dig full kontroll över video och ljud på vilken webbplats som helst: YouTube, SVT Play, Telegram Web, anime- och filmsajter, strömmar och alla andra HTML5-spelare.
+
+⚡ Hastighetskontroll
+• Ctrl + mushjul: ändra mjukt hastigheten på videon under muspekaren.
+• Ctrl + vänsterklick: återställ hastigheten till värdet i inställningarna (1.0x som standard).
+• Ctrl + Shift + siffror: skriv in valfri hastighet direkt (till exempel 2.5x).
+• Hastigheten kommer ihåg separat för varje webbplats.
+
+🔊 Volym och förstärkning
+• Höger musknapp + hjul: håll ned knappen över spelaren (även i helskärm) och rulla: uppåt blir högre, nedåt lägre.
+• Shift + ↑ / ↓: samma sak från tangentbordet.
+• Reglaget på fliken ”Allmänt” förstärker ljudet upp till 300% och sparar värdet för den aktuella webbplatsen.
+
+⏩ Spolning
+• J / L: snabbspola bakåt / framåt med det angivna antalet sekunder.
+• < / > (komma / punkt): stega bildruta för bildruta bakåt och framåt.
+• 0-9: hoppa till % av videon (0 = 0%, 5 = 50%, 9 = 90%).
+• Håll ned ALT och tryck på en siffra för att börja mata in en tidskod. Därefter kan du släppa ALT.
+• Ctrl + Z: ångra ett hopp om du trycker direkt efteråt. Kortkommandot och tiden för att ångra ändras på fliken ”Tangenter”.
+
+🔁 Upprepa avsnitt
+• Knappen på fliken ”Allmänt” eller tangenten G (kan ändras) öppnar en panel nere till vänster på videon.
+• Start och slut anges med tidskoder (1:23, 83, 1:02:03, tiondelar går bra: 1:23.5) eller med musen på minitidslinjen: dra längs tidslinjen för att markera ett avsnitt, eller flytta dess kanter och själva avsnittet.
+• Så länge ”Upprepa avsnittet” är ikryssat hoppar videon tillbaka till avsnittets början när den når slutet. Krysset stänger panelen och stoppar upprepningen.
+
+↩ Fortsätt där du slutade
+• Tillägget kommer ihåg var du stoppade en video. När du öppnar den igen visas etiketten ”Fortsätt” nere till vänster. Den döljs av sig själv efter angivet antal sekunder, eller med krysset.
+• Endast videor längre än en minut sparas; direktsändningar sparas inte.
+
+◀◀ Baklänges (videon bakåt)
+• R eller rutan ”Spela videon baklänges” på fliken ”Allmänt”: video och ljud går i motsatt riktning i din hastighet. Trycker du igen stängs det av och videon fortsätter framåt.
+• Det här är ett experiment: webbläsaren kan inte spela baklänges, så videon spelas in i korta stycken och spelas upp omvänt.
+
+🎨 Videofilter
+• Shift + F slår på och av filtren (tangenten kan ändras). Oskärpa, ljusstyrka, kontrast, gråskala, nyans (efter en färg från paletten), invertering, mättnad, sepia och spegling läggs ovanpå varandra.
+• Inställningar kan göras för alla webbplatser eller separat för en webbplats (knappen ”+ Webbplats”).
+• Mallar: spara nuvarande inställningar och klicka sedan på en mall för att tillämpa den på valt område. Mallar kan dras, byta namn och få en ikon (emoji eller bild).
+
+Gör det till ditt eget
+• På fliken ”Tangenter” klickar du på ett fält och sedan på önskad tangent (eller musknapp).
+• Ta bort en bindning: klicka på fältet och tryck på Esc (eller Delete / Backspace).
+• Ändra färger, genomskinlighet, teckenstorlek och placering på märkena på skärmen.
+• TTF, OTF, WOFF eller WOFF2, högst 2 MB. Typsnittet används i den här menyn och på etiketterna på sidan.
+• Svartlista: stäng av valfri enskild funktion på valfri webbplats.
+• 💾 Säkerhetskopia: på fliken ”Allmänt” kan du exportera alla inställningar till en fil och läsa in dem igen. Import ersätter nuvarande inställningar.
+• 180 språk
+• Listan har en sökfunktion.
+
+Integritet
+Overclock fungerar helt i din webbläsare. Det samlar inte in, skickar eller säljer några data. Den enda behörigheten är ”storage”, för att spara dina inställningar.
+
+Day_Fanton

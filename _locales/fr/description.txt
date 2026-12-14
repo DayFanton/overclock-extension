@@ -1,0 +1,54 @@
+Vitesse, volume, boucle, lecture inversée et filtres pour toute vidéo.
+
+Overclock vous donne un contrôle total sur la vidéo et l’audio sur n’importe quel site : YouTube, Dailymotion, Telegram Web, sites d’animés et de films, diffusions en direct et tout autre lecteur HTML5.
+
+⚡ Vitesse de lecture
+• Ctrl + molette de la souris : modification fluide de la vitesse de la vidéo sous le curseur.
+• Ctrl + clic gauche : remet la vitesse à la valeur des paramètres (par défaut 1.0x).
+• Ctrl + Shift + chiffres : saisie directe d’une vitesse quelconque (par exemple 2.5x).
+• La vitesse est mémorisée séparément pour chaque site.
+
+🔊 Volume et amplification
+• Clic droit + molette : maintenez le bouton au-dessus du lecteur (y compris en plein écran) et faites défiler : vers le haut, plus fort ; vers le bas, moins fort.
+• Shift + ↑ / ↓: la même chose au clavier.
+• Le curseur de l’onglet « Général » amplifie le son jusqu’à 300% et mémorise la valeur pour le site actuel.
+
+⏩ Avance et retour
+• J / L: retour arrière / avance rapide de la durée réglée, en secondes.
+• < / > (Virgule / Point) : retour et avance image par image.
+• 0-9: aller à un point de la vidéo (0 = 0%, 5 = 50%, 9 = 90%).
+• Maintenez ALT et appuyez sur un chiffre pour commencer la saisie du timecode. Ensuite, vous pouvez relâcher ALT.
+• Ctrl + Z: annule le saut si l’on appuie juste après. La combinaison et le délai d’annulation se modifient dans l’onglet « Raccourcis ».
+
+🔁 Répétition d’un segment
+• Le bouton de l’onglet « Général » ou la touche G (modifiable) ouvre le panneau en bas à gauche de la vidéo.
+• Le début et la fin se définissent avec des timecodes (1:23, 83, 1:02:03, avec des dixièmes possibles : 1:23.5) ou à la souris sur la mini-barre : faites glisser sur la barre pour sélectionner un segment, ou déplacez ses bords et le segment lui-même.
+• Tant que la case « Répéter le segment » est cochée, la vidéo revient au début du segment à sa fin. La croix ferme le panneau et arrête la répétition.
+
+↩ Reprise à la position d’arrêt
+• L’extension mémorise où vous avez arrêté la vidéo. Lorsque vous rouvrez la vidéo, une étiquette « Reprendre » apparaît en bas à gauche. Elle disparaît d’elle-même après le nombre de secondes réglé, ou via la croix.
+• Seules les vidéos de plus d’une minute sont mémorisées ; les diffusions en direct ne le sont pas.
+
+◀◀ Lecture inversée (vidéo à l’envers)
+• R ou la case « Lire la vidéo à l’envers » dans l’onglet « Général » : la vidéo et le son défilent à l’envers à la vitesse choisie. Un nouvel appui désactive la lecture inversée, et la vidéo repart en avant.
+• C’est une expérimentation : le navigateur ne sait pas lire à l’envers, donc la vidéo est enregistrée par petits morceaux et rejouée dans le sens inverse.
+
+🎨 Filtres vidéo
+• Shift + F active et désactive les filtres (la touche peut être modifiée). Le flou, la luminosité, le contraste, les niveaux de gris, la teinte (selon la couleur de la palette), l’inversion des couleurs, la saturation, la sépia et le miroir se superposent.
+• Les réglages peuvent s’appliquer à tous les sites ou séparément à un site (bouton « + Site »). Les valeurs propres à un site sont prioritaires sur les valeurs générales.
+• Modèles : enregistrez les réglages actuels, puis cliquez sur un modèle pour l’appliquer à la zone choisie. Les modèles peuvent être glissés, renommés et recevoir une icône (émoji ou image).
+
+Personnalisez tout
+• Dans l’onglet « Raccourcis », cliquez sur le champ puis sur la touche souhaitée (ou sur un bouton de souris).
+• Supprimer le raccourci : cliquez sur le champ puis sur Esc (ou Delete / Backspace).
+• Modifiez les couleurs, l’opacité, la taille de police et la position des pastilles à l’écran.
+• TTF, OTF, WOFF ou WOFF2, jusqu’à 2 Mo. La police s’applique à ce menu et aux étiquettes sur la page.
+• Liste noire : désactivez n’importe quelle fonction sur n’importe quel site.
+• 💾 Sauvegarde : dans l’onglet « Général », vous pouvez exporter tous les paramètres dans un fichier et les réimporter ensuite. L’importation remplace les paramètres actuels.
+• 180 langues
+• La liste comporte une recherche.
+
+Confidentialité
+Overclock fonctionne entièrement dans votre navigateur. Il ne collecte, n’envoie ni ne vend aucune donnée. La seule autorisation utilisée est « storage », pour enregistrer vos réglages.
+
+Day_Fanton

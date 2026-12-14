@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Kiirus, helitugevus, silmus, tagurpidi esitus ja filtrid igale videole.",
+    "description": "Short description (max 132 characters)"
+  }
+}

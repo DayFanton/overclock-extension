@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Control video speed up to 16×, boost volume to 300%, loop, reverse, filters and hotkeys on any site.",
+    "description": "Short description (max 132 characters)"
+  }
+}

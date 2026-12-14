@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Bilis, lakas ng tunog, loop, pabalik na pag-play at mga filter para sa anumang video.",
+    "description": "Short description (max 132 characters)"
+  }
+}

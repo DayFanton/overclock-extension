@@ -1,0 +1,54 @@
+Nopeus, äänenvoimakkuus, silmukka, taaksepäin toisto ja suodattimet kaikille videoille.
+
+Overclock antaa täyden hallinnan videoon ja ääneen millä tahansa sivustolla: YouTube, Yle Areena, Telegram Web, anime- ja elokuvasivustot, lähetykset ja mikä tahansa muu HTML5-soitin.
+
+⚡ Nopeuden hallinta
+• Ctrl + hiiren rulla: muuttaa kohdistimen alla olevan videon nopeutta sujuvasti.
+• Ctrl + vasen napsautus: palauttaa nopeuden asetuksissa olevaan arvoon (oletus 1.0x).
+• Ctrl + Shift + numerot: kirjoita mikä tahansa nopeus suoraan (esimerkiksi 2.5x).
+• Nopeus muistetaan erikseen jokaiselle sivustolle.
+
+🔊 Äänenvoimakkuus ja vahvistus
+• Hiiren oikea painike + rulla: pidä painiketta toistimen päällä (myös koko näytön tilassa) ja pyöritä rullaa: ylös kovemmalle, alas hiljaisemmalle.
+• Shift + ↑ / ↓: sama näppäimistöllä.
+• “Yleiset”-välilehden liukusäädin vahvistaa ääntä 300 %:iin asti ja muistaa arvon nykyiselle sivustolle.
+
+⏩ Kelaus
+• J / L: pikakelaus taaksepäin / eteenpäin asetetun sekuntimäärän verran.
+• < / > (pilkku / piste): ruutu kerrallaan taaksepäin ja eteenpäin.
+• 0-9: siirry tiettyyn kohtaan videossa prosentteina (0 = 0 %, 5 = 50 %, 9 = 90 %).
+• Pidä ALT painettuna ja paina numeroa aloittaaksesi aikakoodin syötön. Sen jälkeen ALT:n voi vapauttaa.
+• Ctrl + Z: kumoaa siirtymisen, jos sitä painetaan heti sen jälkeen. Yhdistelmää ja kumoamisaikaa voi muuttaa “Näppäimet”-välilehdellä.
+
+🔁 Jakson toisto
+• “Yleiset”-välilehden painike tai näppäin G (muutettavissa) avaa paneelin videon vasempaan alakulmaan.
+• Alku ja loppu asetetaan aikakoodeilla (1:23, 83, 1:02:03, kymmenesosat sallittu: 1:23.5) tai hiirellä minikäyttöaikajanalla: vedä aikajanaa valitaksesi jakson tai siirrä sen reunoja ja itse jaksoa.
+• Kun “Toista jakso” on valittuna, video palaa jakson loppuun päästyään sen alkuun. Rastipainike sulkee paneelin ja pysäyttää toiston.
+
+↩ Jatka kohdasta, johon jäit
+• Laajennus muistaa, mihin kohtaan videossa jäit. Kun avaat sen uudelleen, vasempaan alakulmaan ilmestyy “Jatka”-merkki. Se katoaa itsestään asetetun sekuntimäärän jälkeen tai rastipainikkeella.
+• Vain yli minuutin pituiset videot muistetaan; suoria lähetyksiä ei muisteta.
+
+◀◀ Takaperin toisto (video taaksepäin)
+• R tai “Toista video takaperin” -valintaruutu “Yleiset”-välilehdellä: video ja ääni kulkevat vastakkaiseen suuntaan nopeudellasi. Uusi painallus kytkee toiston pois, ja video jatkaa eteenpäin.
+• Tämä on kokeellinen toiminto: selain ei osaa toistaa taaksepäin, joten video tallennetaan lyhyinä paloina ja toistetaan käänteisessä järjestyksessä.
+
+🎨 Videosuodattimet
+• Shift + F kytkee suodattimet päälle ja pois (näppäintä voi vaihtaa). Sumennus, kirkkaus, kontrasti, harmaasävy, sävy (paletin värin mukaan), värien käänteisyys, kyllästys, seepia ja peilaus kerrostuvat päällekkäin.
+• Asetukset voi määrittää kaikille sivustoille tai erikseen yhdelle sivustolle (painike “+ Sivusto”).
+• Mallit: tallenna nykyiset asetukset ja napsauta sitten mallia ottaaksesi sen käyttöön valitussa kohteessa. Malleja voi vetää, nimetä uudelleen ja niille voi vaihtaa kuvakkeen (emoji tai kuva).
+
+Tee siitä omasi
+• Napsauta “Näppäimet”-välilehdellä kenttää ja sitten haluamaasi näppäintä (tai hiiren painiketta).
+• Poista määritys: napsauta kenttää ja paina sitten Esc (tai Delete / Backspace).
+• Muuta näytön merkkien värejä, läpinäkyvyyttä, fonttikokoa ja sijaintia.
+• TTF, OTF, WOFF tai WOFF2, enintään 2 Mt. Fonttia käytetään tässä valikossa ja sivun merkeissä.
+• Estolista: poista mikä tahansa yksittäinen toiminto käytöstä millä tahansa sivustolla.
+• 💾 Varmuuskopio: “Yleiset”-välilehdellä voit viedä kaikki asetukset tiedostoon ja ladata ne takaisin. Tuonti korvaa nykyiset asetukset.
+• 180 kieltä
+• Luettelossa on haku. Painike “Piilota tiettyjä kieliä” poistaa tarpeettomat kielet yleisestä luettelosta: ne siirtyvät “Piilotetut kielet” -välilehdelle, jossa niihin voi yhä vaihtaa tai palauttaa ne yleiseen luetteloon.
+
+Tietosuoja
+Overclock toimii kokonaan selaimessasi. Se ei kerää, lähetä tai myy mitään tietoja. Ainoa käytetty lupa on “storage” asetusten tallentamiseen.
+
+Day_Fanton

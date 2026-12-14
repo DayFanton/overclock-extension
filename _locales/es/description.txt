@@ -1,0 +1,54 @@
+Velocidad, volumen, bucle, reversa y filtros para cualquier vídeo.
+
+Overclock te da control total sobre el vídeo y el audio en cualquier sitio web: YouTube, Twitch, Telegram Web, sitios de anime y cine, retransmisiones y cualquier otro reproductor HTML5.
+
+⚡ Control de velocidad
+• Ctrl + rueda del ratón: cambio suave de la velocidad del video bajo el cursor.
+• Ctrl + clic izquierdo: restablece la velocidad al valor de los ajustes (predeterminado 1.0x).
+• Ctrl + Shift + números: escribir directamente cualquier velocidad (por ejemplo, 2.5x).
+• La velocidad se recuerda por separado para cada sitio.
+
+🔊 Volumen y amplificación
+• Botón derecho del ratón + rueda: mantén pulsado el botón derecho sobre el reproductor (también en pantalla completa) y gira la rueda: hacia arriba sube el volumen, hacia abajo lo baja.
+• Shift + ↑ / ↓: lo mismo con el teclado.
+• El control deslizante de la pestaña «General» amplifica el sonido hasta el 300% y recuerda el valor para el sitio actual.
+
+⏩ Salto
+• J / L: salto rápido atrás / adelante en los segundos indicados.
+• < / > (Coma / Punto): salto de fotograma atrás y adelante.
+• 0-9: ir a un porcentaje del video (0 = 0%, 5 = 50%, 9 = 90%).
+• Mantén pulsado ALT y pulsa un número para empezar a escribir la marca de tiempo. Después puedes soltar ALT.
+• Ctrl + Z: deshacer el salto si pulsas justo después de hacerlo. La combinación y el tiempo para deshacer se cambian en la pestaña «Teclas».
+
+🔁 Repetir segmento
+• El botón de la pestaña «General» o la tecla G (se puede cambiar) abre el panel en la parte inferior izquierda del video.
+• El inicio y el final se indican con marcas de tiempo (1:23, 83, 1:02:03; también con décimas: 1:23.5) o con el ratón en la mini barra: arrastra sobre la barra para seleccionar un segmento, o mueve sus bordes y el propio segmento.
+• Mientras esté marcada la casilla «Repetir segmento», al llegar al final del segmento el video vuelve a su inicio. La cruz cierra el panel y detiene la repetición.
+
+↩ Volver al punto de parada
+• La extensión recuerda dónde detuviste el video. Cuando lo vuelvas a abrir, abajo a la izquierda aparecerá una etiqueta «Volver». Se oculta sola al cabo de los segundos indicados o con la cruz.
+• Solo se recuerdan los videos de más de un minuto; las emisiones en directo no se recuerdan.
+
+◀◀ Reverso (video hacia atrás)
+• R o la casilla «Reproducir video hacia atrás» en la pestaña «General»: el video y el sonido van en sentido contrario, a la velocidad que elijas. Si vuelves a pulsar, el reverso se desactiva y el video sigue reproduciéndose hacia delante.
+• Es un experimento: el navegador no sabe reproducir hacia atrás, así que el video se graba en fragmentos cortos y se reproduce al revés.
+
+🎨 Filtros de video
+• Shift + F activa y desactiva los filtros (la tecla se puede cambiar). Desenfoque, brillo, contraste, escala de grises, tono (según el color de la paleta), inversión, saturación, sepia y reflejo se combinan entre sí.
+• Los ajustes pueden ser para todos los sitios o solo para un sitio (botón «+ Sitio»).
+• Plantillas: guarda los ajustes actuales y luego haz clic en una plantilla para aplicarla al ámbito elegido. Las plantillas se pueden arrastrar, renombrar y cambiar de icono (emoji o imagen).
+
+Personalízalo a tu gusto
+• En la pestaña «Teclas», haz clic en el campo y luego pulsa la tecla deseada (o un botón del ratón).
+• Quitar el atajo: haz clic en el campo y luego pulsa Esc (o Delete / Backspace).
+• Cambia el color, la opacidad, el tamaño de fuente y la posición de los indicadores en pantalla.
+• TTF, OTF, WOFF o WOFF2, hasta 2 MB. La fuente se aplica a este menú y a las etiquetas sobre el video.
+• Lista negra: desactiva cualquier función concreta en cualquier sitio.
+• 💾 Copia de seguridad: en la pestaña «General» puedes exportar todos los ajustes a un archivo y volver a cargarlos. Al importar, se reemplazan los ajustes actuales.
+• 180 idiomas
+• La lista tiene búsqueda. El botón «Ocultar algunos idiomas» saca los idiomas innecesarios de la lista general: pasan a la pestaña «Idiomas ocultos», donde todavía se puede cambiar a ellos o devolverlos a la lista general.
+
+Privacidad
+Overclock funciona por completo en tu navegador. No recopila, envía ni vende ningún dato. El único permiso que usa es «storage», para guardar tus ajustes.
+
+Day_Fanton

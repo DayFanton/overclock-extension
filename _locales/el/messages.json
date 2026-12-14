@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Ταχύτητα, ένταση, επανάληψη, αναπαραγωγή προς τα πίσω και φίλτρα για κάθε βίντεο.",
+    "description": "Short description (max 132 characters)"
+  }
+}

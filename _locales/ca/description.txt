@@ -1,0 +1,54 @@
+Velocitat, volum, bucle, reproducció inversa i filtres per a qualsevol vídeo.
+
+Overclock et dona control total sobre el vídeo i l’àudio a qualsevol lloc web: YouTube, 3Cat, Telegram Web, llocs d’anime i cinema, emissions en directe i qualsevol altre reproductor HTML5.
+
+⚡ Control de velocitat
+• Ctrl + roda del ratolí: canvia suaument la velocitat del vídeo que hi ha sota el cursor.
+• Ctrl + clic esquerre: restableix la velocitat al valor de la configuració (1.0x per defecte).
+• Ctrl + Shift + xifres: escriu directament qualsevol velocitat (per exemple, 2.5x).
+• La velocitat es recorda per separat per a cada lloc.
+
+🔊 Volum i amplificació
+• Botó dret del ratolí + roda: mantén premut el botó sobre el reproductor (també en pantalla completa) i gira la roda: amunt puja el volum, avall el baixa.
+• Shift + ↑ / ↓: el mateix amb el teclat.
+• El control lliscant de la pestanya «General» amplifica el so fins al 300 % i recorda el valor per al lloc actual.
+
+⏩ Retrocés i avanç
+• J / L: retrocés / avanç ràpid pel nombre de segons definit.
+• < / > (coma / punt): avança o retrocedeix fotograma a fotograma.
+• 0-9: salta a un % del vídeo (0 = 0 %, 5 = 50 %, 9 = 90 %).
+• Mantén premuda ALT i prem una xifra per començar a introduir un codi de temps. Després pots deixar anar ALT.
+• Ctrl + Z: desfà un salt si es prem just després. La drecera i el temps per desfer es canvien a la pestanya «Tecles».
+
+🔁 Bucle de fragment
+• El botó de la pestanya «General» o la tecla G (es pot canviar) obre un tauler a la part inferior esquerra del vídeo.
+• L'inici i el final s'estableixen amb codis de temps (1:23, 83, 1:02:03, es permeten dècimes: 1:23.5) o amb el ratolí sobre la mini línia de temps: arrossega per la línia per seleccionar un fragment, o mou-ne els extrems i el fragment sencer.
+• Mentre «Repeteix el fragment» estigui marcat, el vídeo torna a l'inici del fragment quan arriba al final. El botó X tanca el tauler i atura el bucle.
+
+↩ Reprèn on t'has aturat
+• L'extensió recorda on t'has aturat en un vídeo. Quan el tornes a obrir, a baix a l'esquerra apareix la insígnia «Reprèn». S'amaga sola passats els segons definits, o amb el botó X.
+• Només es recorden els vídeos de més d'un minut; els directes no es recorden.
+
+◀◀ Inversa (vídeo cap enrere)
+• R o la casella «Reprodueix el vídeo enrere» de la pestanya «General»: el vídeo i el so es reprodueixen en sentit contrari a la teva velocitat. Si el tornes a prémer, la reproducció inversa es desactiva i el vídeo continua cap endavant.
+• És un experiment: el navegador no pot reproduir cap enrere, així que el vídeo s'enregistra en trossos curts i es reprodueix a l'inrevés.
+
+🎨 Filtres de vídeo
+• Shift + F activa i desactiva els filtres (la tecla es pot canviar). El desenfocament, la brillantor, el contrast, l'escala de grisos, el to (segons un color de la paleta), la inversió, la saturació, la sèpia i el gir se sumen entre ells.
+• La configuració es pot definir per a tots els llocs o per separat per a un lloc (botó «+ Lloc»).
+• Plantilles: desa la configuració actual i després fes clic en una plantilla per aplicar-la a l'àmbit seleccionat. Les plantilles es poden arrossegar, reanomenar i dotar d'una icona (emoji o imatge).
+
+Personalitza-ho
+• A la pestanya «Tecles», fes clic en un camp i després a la tecla que vulguis (o un botó del ratolí).
+• Eliminar una assignació: fes clic al camp i després Esc (o Delete / Backspace).
+• Canvia els colors, l’opacitat, la mida de la lletra i la posició dels indicadors a la pantalla.
+• TTF, OTF, WOFF o WOFF2, fins a 2 MB. El tipus de lletra s'aplica a aquest menú i a les insígnies de la pàgina.
+• Llista negra: desactiva qualsevol funció concreta a qualsevol lloc.
+• 💾 Còpia de seguretat: a la pestanya «General» pots exportar tota la configuració a un fitxer i tornar-la a carregar. La importació substitueix la configuració actual.
+• 180 llengües
+• La llista té cercador. El botó «Amaga alguns idiomes» treu els idiomes que no necessites de la llista principal: passen a la pestanya «Idiomes amagats», des d'on encara pots canviar-hi o tornar-los a la llista principal.
+
+Privadesa
+Overclock funciona totalment al teu navegador. No recull, envia ni ven cap dada. L’únic permís que utilitza és «storage», per desar els teus ajustes.
+
+Day_Fanton

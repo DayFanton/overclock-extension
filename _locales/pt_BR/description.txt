@@ -1,0 +1,54 @@
+Velocidade, volume, repetição, reverso e filtros para qualquer vídeo.
+
+O Overclock dá controle total sobre vídeo e áudio em qualquer site: YouTube, Instagram, Telegram Web, sites de anime e filmes, transmissões e qualquer outro player HTML5.
+
+⚡ Controle de velocidade
+• Ctrl + Roda do mouse: alteração gradual da velocidade do vídeo sob o cursor.
+• Ctrl + clique esquerdo: redefine a velocidade para o valor das configurações (padrão 1.0x).
+• Ctrl + Shift + números: digitação direta de qualquer velocidade (por exemplo, 2.5x).
+• A velocidade é lembrada separadamente para cada site.
+
+🔊 Volume e amplificação
+• Botão direito do mouse + roda: mantenha o botão pressionado sobre o player (inclusive em tela cheia) e gire a roda: para cima aumenta, para baixo diminui.
+• Shift + ↑ / ↓: o mesmo pelo teclado.
+• O controle deslizante na aba “Geral” amplifica o som até 300% e lembra o valor para o site atual.
+
+⏩ Avançar e retroceder
+• J / L: retrocede / avança rapidamente o número de segundos definido.
+• < / > (Vírgula / Ponto): retrocede e avança quadro a quadro.
+• 0-9: vai para a porcentagem indicada do vídeo (0 = 0%, 5 = 50%, 9 = 90%).
+• Mantenha ALT pressionado e pressione um número para começar a digitar o timecode. Depois, ALT pode ser solto.
+• Ctrl + Z: desfaz o salto se for pressionado logo depois dele. A combinação e o tempo para desfazer são alterados na aba “Teclas”.
+
+🔁 Repetir trecho
+• O botão na aba “Geral” ou a tecla G (configurável) abre o painel no canto inferior esquerdo do vídeo.
+• O início e o fim são definidos por timecodes (1:23, 83, 1:02:03, também com décimos: 1:23.5) ou com o mouse na minibarra: arraste na barra para selecionar um trecho ou mova as bordas e o próprio trecho.
+• Enquanto a caixa “Repetir trecho” estiver marcada, o vídeo volta ao início do trecho ao chegar ao fim. O X fecha o painel e interrompe a repetição.
+
+↩ Retomar de onde parou
+• A extensão lembra onde você parou o vídeo. Ao abri-lo de novo, aparece no canto inferior esquerdo o aviso “Retomar”. Ele some sozinho após o número de segundos definido ou pelo X.
+• Só são lembrados vídeos com mais de um minuto; transmissões ao vivo não são lembradas.
+
+◀◀ Reverso (vídeo ao contrário)
+• R ou a caixa “Reproduzir vídeo ao contrário” na aba “Geral”: o vídeo e o som seguem no sentido inverso, na velocidade definida. Pressionar de novo desativa o reverso, e o vídeo volta a ser reproduzido normalmente.
+• É um recurso experimental: o navegador não consegue reproduzir para trás, então o vídeo é gravado em pequenos trechos e reproduzido ao contrário.
+
+🎨 Filtros de vídeo
+• Shift + F liga e desliga os filtros (a tecla pode ser alterada). Desfoque, brilho, contraste, tons de cinza, matiz (pela cor da paleta), inversão, saturação, sépia e espelhamento se combinam entre si.
+• As configurações podem ser definidas para todos os sites ou separadamente para um site (botão “+ Site”).
+• Modelos: salve as configurações atuais e clique em um modelo para aplicá-lo à área selecionada. Os modelos podem ser arrastados, renomeados e ganhar um ícone (emoji ou imagem).
+
+Deixe do seu jeito
+• Na aba “Teclas”, clique no campo e depois na tecla desejada (ou em um botão do mouse).
+• Remover um atalho: clique no campo e depois em Esc (ou Delete / Backspace).
+• Altere cores, opacidade, tamanho da fonte e posição dos indicadores na tela.
+• TTF, OTF, WOFF ou WOFF2, até 2 MB. A fonte é aplicada a este menu e aos indicadores na página.
+• Lista de bloqueio: desative qualquer função individual em qualquer site.
+• 💾 Backup: na aba “Geral” é possível exportar todas as configurações para um arquivo e importá-las de volta. A importação substitui as configurações atuais.
+• 180 idiomas
+• A lista tem busca. O botão “Ocultar alguns idiomas” remove os idiomas desnecessários da lista geral: eles vão para a aba “Idiomas ocultos”, onde ainda é possível alternar para eles ou devolvê-los à lista geral.
+
+Privacidade
+O Overclock funciona inteiramente no seu navegador. Ele não coleta, envia nem vende dados. A única permissão usada é «storage», para salvar suas configurações.
+
+Day_Fanton

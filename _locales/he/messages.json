@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "מהירות, עוצמת שמע, לולאה, ניגון לאחור ומסננים לכל סרטון.",
+    "description": "Short description (max 132 characters)"
+  }
+}

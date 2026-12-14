@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Nopeus, äänenvoimakkuus, silmukka, taaksepäin toisto ja suodattimet kaikille videoille.",
+    "description": "Short description (max 132 characters)"
+  }
+}

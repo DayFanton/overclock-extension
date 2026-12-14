@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "ఏ వీడియోకైనా వేగం, వాల్యూమ్, లూప్, రివర్స్ ప్లే, ఫిల్టర్లు.",
+    "description": "Short description (max 132 characters)"
+  }
+}

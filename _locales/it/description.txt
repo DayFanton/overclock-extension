@@ -1,0 +1,54 @@
+Velocità, volume, loop, riproduzione inversa e filtri per ogni video.
+
+Overclock ti dà il pieno controllo di video e audio su qualsiasi sito: YouTube, Twitch, Telegram Web, siti di anime e film, streaming e qualsiasi altro player HTML5.
+
+⚡ Controllo della velocità
+• Ctrl + Rotella del mouse: variazione graduale della velocità del video sotto il cursore.
+• Ctrl + clic sinistro: ripristina la velocità al valore delle impostazioni (predefinito 1.0x).
+• Ctrl + Shift + numeri: inserimento diretto di qualsiasi velocità (ad esempio 2.5x).
+• La velocità viene ricordata separatamente per ogni sito.
+
+🔊 Volume e amplificazione
+• Pulsante destro del mouse + rotella: tieni premuto il pulsante sopra il lettore (anche a schermo intero) e scorri la rotella: verso l’alto più forte, verso il basso più piano.
+• Shift + ↑ / ↓: lo stesso dalla tastiera.
+• Il cursore nella scheda «Generale» amplifica l’audio fino al 300% e ricorda il valore per il sito attuale.
+
+⏩ Riavvolgimento
+• J / L: riavvolgimento rapido indietro / avanti di un numero di secondi impostato.
+• < / > (Virgola / Punto): riavvolgimento fotogramma per fotogramma indietro e avanti.
+• 0-9: salto alla percentuale del video (0 = 0%, 5 = 50%, 9 = 90%).
+• Tieni premuto ALT e premi un numero per iniziare a inserire il timecode. Poi si può rilasciare ALT.
+• Ctrl + Z: annulla il riavvolgimento, se premuto subito dopo. La combinazione e il tempo per annullare si modificano nella scheda «Scorciatoie».
+
+🔁 Ripetizione di un segmento
+• Il pulsante nella scheda «Generale» o il tasto G (modificabile) apre il pannello in basso a sinistra del video.
+• L’inizio e la fine si impostano con i timecode (1:23, 83, 1:02:03, anche con i decimi: 1:23.5) oppure con il mouse sulla mini-barra: trascina sulla barra per selezionare un segmento, oppure sposta i suoi bordi o il segmento stesso.
+• Finché è spuntata la casella «Ripeti segmento», alla fine del segmento il video torna al suo inizio. Il pulsante × chiude il pannello e interrompe la ripetizione.
+
+↩ Ripresa dal punto di interruzione
+• L’estensione ricorda dove hai interrotto il video. Quando lo riapri, in basso a sinistra compare l’etichetta «Torna». Scompare da sola dopo un numero di secondi impostato, oppure con il pulsante ×.
+• Vengono ricordati solo i video più lunghi di un minuto; le dirette non vengono ricordate.
+
+◀◀ Inversione (video all’indietro)
+• R oppure la casella «Riproduci il video all’indietro» nella scheda «Generale»: video e audio vanno all’indietro alla velocità scelta. Premendo di nuovo si disattiva l’inversione e il video riprende a scorrere in avanti.
+• È una funzione sperimentale: il browser non sa riprodurre all’indietro, quindi il video viene registrato a piccoli segmenti e riprodotto al contrario.
+
+🎨 Filtri video
+• Shift + F attiva e disattiva i filtri (il tasto si può cambiare). Sfocatura, luminosità, contrasto, scala di grigi, tonalità (in base al colore della tavolozza), inversione, saturazione, seppia e rispecchiamento si sovrappongono.
+• Le impostazioni si possono definire per tutti i siti oppure per un singolo sito (pulsante «+ Sito»).
+• Modelli: salva le impostazioni correnti, poi fai clic su un modello per applicarlo all’ambito selezionato. I modelli si possono trascinare, rinominare e dotare di un’icona (emoji o immagine).
+
+Personalizza tutto
+• Nella scheda «Scorciatoie» fai clic sul campo e poi sul tasto desiderato (o sul pulsante del mouse).
+• Rimuovere l’assegnazione: fai clic sul campo e poi premi Esc (oppure Delete / Backspace).
+• Cambia colori, opacità, dimensione del carattere e posizione degli indicatori sullo schermo.
+• TTF, OTF, WOFF o WOFF2, fino a 2 MB. Il carattere si applica a questo menu e alle etichette sulla pagina.
+• Lista nera: disattiva qualsiasi singola funzione su qualsiasi sito.
+• 💾 Copia di backup: nella scheda «Generale» si possono esportare tutte le impostazioni in un file e importarle di nuovo. L’importazione sostituisce le impostazioni attuali.
+• 180 lingue
+• L’elenco ha una ricerca. Il pulsante «Nascondi alcune lingue» rimuove le lingue non necessarie dall’elenco generale: finiscono nella scheda «Lingue nascoste», dove si può ancora passare a una di esse oppure riportarla nell’elenco generale.
+
+Privacy
+Overclock funziona interamente nel tuo browser. Non raccoglie, invia né vende alcun dato. L’unico permesso usato è «storage», per salvare le impostazioni.
+
+Day_Fanton

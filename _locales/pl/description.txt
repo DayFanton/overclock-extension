@@ -1,0 +1,54 @@
+Prędkość, głośność, zapętlenie, odtwarzanie wstecz i filtry dla każdego wideo.
+
+Overclock daje pełną kontrolę nad wideo i dźwiękiem na każdej stronie: YouTube, CDA, Telegram Web, serwisach z anime i filmami, transmisjach i każdym innym odtwarzaczu HTML5.
+
+⚡ Sterowanie prędkością
+• Ctrl + Kółko myszy: płynna zmiana prędkości wideo pod kursorem.
+• Ctrl + LPM: reset prędkości do wartości z ustawień (domyślnie 1.0x).
+• Ctrl + Shift + cyfry: bezpośrednie wpisanie dowolnej prędkości (np. 2.5x).
+• Prędkość jest zapamiętywana osobno dla każdej strony.
+
+🔊 Głośność i wzmocnienie
+• Prawy przycisk myszy + kółko: przytrzymaj przycisk nad odtwarzaczem (także w trybie pełnoekranowym) i kręć kółkiem: w górę głośniej, w dół ciszej.
+• Shift + ↑ / ↓: to samo z klawiatury.
+• Suwak na karcie „Ogólne” wzmacnia dźwięk do 300% i zapamiętuje wartość dla bieżącej witryny.
+
+⏩ Przewijanie
+• J / L: szybkie przewijanie wstecz / do przodu o zadaną liczbę sekund.
+• < / > (Przecinek / Kropka): przewijanie klatka po klatce wstecz i do przodu.
+• 0-9: przejście do % wideo (0 = 0%, 5 = 50%, 9 = 90%).
+• Przytrzymaj ALT i naciśnij cyfrę, aby zacząć wpisywać kod czasowy. Potem ALT można puścić.
+• Ctrl + Z: cofnięcie przewinięcia, jeśli użyjesz skrótu zaraz po nim. Skrót i czas na cofnięcie można zmienić na karcie „Klawisze”.
+
+🔁 Powtórka fragmentu
+• Przycisk na karcie „Ogólne” lub klawisz G (można zmienić) otwiera panel w lewym dolnym rogu wideo.
+• Początek i koniec ustawia się kodami czasowymi (1:23, 83, 1:02:03, można też z dziesiątymi częściami sekundy: 1:23.5) albo myszą na minipasku: przeciągnij po pasku, aby zaznaczyć fragment, lub przesuwaj jego krawędzie i sam fragment.
+• Dopóki pole „Powtarzaj fragment” jest zaznaczone, wideo na końcu fragmentu wraca na jego początek. Krzyżyk zamyka panel i zatrzymuje powtarzanie.
+
+↩ Powrót do miejsca zatrzymania
+• Rozszerzenie zapamiętuje, gdzie zatrzymano wideo. Gdy otworzysz je ponownie, w lewym dolnym rogu pojawi się plakietka „Wróć”. Znika sama po ustawionej liczbie sekund lub po kliknięciu krzyżyka.
+• Zapamiętywane są tylko wideo dłuższe niż minuta, transmisje na żywo nie są zapamiętywane.
+
+◀◀ Rewers (wideo wstecz)
+• R lub pole „Odtwarzaj wideo wstecz” na karcie „Ogólne”: wideo i dźwięk idą w odwrotną stronę z wybraną prędkością. Ponowne naciśnięcie wyłącza rewers, a wideo gra dalej do przodu.
+• To eksperyment: przeglądarka nie potrafi odtwarzać wstecz, dlatego wideo jest nagrywane krótkimi kawałkami i odtwarzane od końca.
+
+🎨 Filtry wideo
+• Shift + F włącza i wyłącza filtry (klawisz można zmienić). Rozmycie, jasność, kontrast, skala szarości, odcień (według koloru z palety), odwrócenie kolorów, nasycenie, sepia i odbicie nakładają się na siebie.
+• Ustawienia można określić dla wszystkich witryn lub osobno dla jednej witryny (przycisk „+ Witryna”).
+• Szablony: zapisz bieżące ustawienia, a potem kliknij szablon, aby zastosować go w wybranym zakresie. Szablony można przeciągać, zmieniać im nazwy i ikony (emoji lub obraz).
+
+Dopasuj do siebie
+• Na karcie „Klawisze” kliknij pole, a potem wybrany klawisz (lub przycisk myszy).
+• Usuwanie przypisania: kliknij pole, a potem Esc (lub Delete / Backspace).
+• Zmieniaj kolory, przezroczystość, rozmiar czcionki i położenie plakietek na ekranie.
+• TTF, OTF, WOFF lub WOFF2, do 2 MB. Czcionka jest stosowana w tym menu i na plakietkach na stronie.
+• Czarna lista: wyłącz dowolną funkcję na dowolnej stronie.
+• 💾 Kopia zapasowa: na karcie „Ogólne” można wyeksportować wszystkie ustawienia do pliku i wczytać je z powrotem. Import zastępuje bieżące ustawienia.
+• 180 języków
+• Na liście jest wyszukiwarka.
+
+Prywatność
+Overclock działa w całości w Twojej przeglądarce. Nie zbiera, nie wysyła ani nie sprzedaje żadnych danych. Jedyne używane uprawnienie to „storage”, służące do zapisywania ustawień.
+
+Day_Fanton

@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "为任何视频提供速度、音量、区间循环、倒放和滤镜。",
+    "description": "Short description (max 132 characters)"
+  }
+}

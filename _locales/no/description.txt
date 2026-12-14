@@ -1,0 +1,54 @@
+Hastighet, volum, sløyfe, baklengs avspilling og filtre for alle videoer.
+
+Overclock gir deg full kontroll over video og lyd på alle nettsteder: YouTube, NRK TV, Telegram Web, anime- og filmsider, strømmer og alle andre HTML5-spillere.
+
+⚡ Styring av hastighet
+• Ctrl + musehjul: endrer jevnt hastigheten på videoen under pekeren.
+• Ctrl + venstreklikk: tilbakestiller hastigheten til verdien fra innstillingene (standard 1.0x).
+• Ctrl + Shift + tall: skriv inn en vilkårlig hastighet direkte (for eksempel 2.5x).
+• Hastigheten huskes separat for hvert nettsted.
+
+🔊 Volum og forsterkning
+• Høyre museknapp + hjul: hold knappen inne over spilleren (også i fullskjerm), og drei hjulet: opp er høyere, ned er lavere.
+• Shift + ↑ / ↓: det samme fra tastaturet.
+• Glidebryteren på «Generelt»-fanen forsterker lyden opptil 300 % og husker verdien for det gjeldende nettstedet.
+
+⏩ Spoling
+• J / L: rask spoling tilbake / fram med det angitte antallet sekunder.
+• < / > (komma / punktum): bilde for bilde tilbake og fram.
+• 0-9: hopp til en gitt % av videoen (0 = 0 %, 5 = 50 %, 9 = 90 %).
+• Hold ALT inne, og trykk på et tall for å begynne å skrive inn en tidskode. Etterpå kan du slippe ALT.
+• Ctrl + Z: angrer et hopp hvis du trykker rett etterpå. Snarveien og tiden til å angre endres på «Taster»-fanen.
+
+🔁 Gjenta avsnitt
+• Knappen på «Generelt»-fanen eller tasten G (kan endres) åpner et panel nederst til venstre på videoen.
+• Start og slutt angis med tidskoder (1:23, 83, 1:02:03, tideler er tillatt: 1:23.5) eller med musen på den lille tidslinjen: dra langs tidslinjen for å markere et avsnitt, eller flytt kantene og selve avsnittet.
+• Så lenge «Gjenta avsnittet» er krysset av, hopper videoen tilbake til starten av avsnittet når den når slutten. Krysset lukker panelet og stopper gjentakelsen.
+
+↩ Fortsett der du sluttet
+• Utvidelsen husker hvor du stoppet en video. Når du åpner den på nytt, vises merket «Fortsett» nederst til venstre. Det skjules av seg selv etter det angitte antallet sekunder eller med krysset.
+• Bare videoer på over ett minutt huskes; direktesendinger huskes ikke.
+
+◀◀ Baklengs (video baklengs)
+• R eller avmerkingsboksen «Spill av video baklengs» på «Generelt»-fanen: video og lyd går i motsatt retning med din hastighet. Et nytt trykk slår av baklengs avspilling, og videoen fortsetter framover.
+• Dette er et eksperiment: nettleseren kan ikke spille av baklengs, så videoen tas opp i korte biter og spilles av omvendt.
+
+🎨 Videofiltre
+• Shift + F slår filtrene på og av (tasten kan endres). Uskarphet, lysstyrke, kontrast, gråtoner, fargetone (etter en farge fra paletten), invertering, metning, sepia og speilvending legger seg oppå hverandre.
+• Innstillinger kan angis for alle nettsteder eller separat for ett nettsted («+ Nettsted»-knappen).
+• Maler: lagre de gjeldende innstillingene, og klikk deretter på en mal for å bruke den på det valgte området. Maler kan dras, gis nytt navn og få nytt ikon (emoji eller bilde).
+
+Gjør det til ditt eget
+• På «Taster»-fanen klikker du på et felt og deretter på ønsket tast (eller museknapp).
+• Fjern en tilordning: klikk på feltet, og trykk deretter på Esc (eller Delete / Backspace).
+• Endre farger, gjennomsiktighet, skriftstørrelse og plassering av merkene på skjermen.
+• TTF, OTF, WOFF eller WOFF2, opptil 2 MB. Skrifttypen brukes i denne menyen og på merkene på siden.
+• Svarteliste: slå av en enkelt funksjon på et hvilket som helst nettsted.
+• 💾 Sikkerhetskopi: på «Generelt»-fanen kan du eksportere alle innstillinger til en fil og laste dem inn igjen. Import erstatter de gjeldende innstillingene.
+• 180 språk
+• Listen har søk. Knappen «Skjul enkelte språk» fjerner unødvendige språk fra hovedlisten: de flyttes til «Skjulte språk»-fanen, der du fortsatt kan bytte til dem eller legge dem tilbake i hovedlisten.
+
+Personvern
+Overclock fungerer helt i nettleseren din. Det samler ikke inn, sender eller selger data. Den eneste tillatelsen er «storage», for å lagre innstillingene dine.
+
+Day_Fanton

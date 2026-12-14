@@ -1,0 +1,54 @@
+Greitis, garsas, ciklas, atkūrimas atgal ir filtrai bet kuriam vaizdo įrašui.
+
+Overclock suteikia visišką vaizdo ir garso valdymą bet kurioje svetainėje: YouTube, Facebook, Telegram Web, anime ir filmų svetainėse, transliacijose ir bet kuriame kitame HTML5 grotuve.
+
+⚡ Greičio valdymas
+• Ctrl + pelės ratukas: sklandžiai keiskite po žymekliu esančio vaizdo įrašo greitį.
+• Ctrl + kairysis spustelėjimas: atstato greitį iki nustatymuose nurodytos reikšmės (pagal numatytuosius 1.0x).
+• Ctrl + Shift + skaičiai: tiesiogiai įveskite bet kokį greitį (pavyzdžiui, 2.5x).
+• Greitis įsimenamas atskirai kiekvienai svetainei.
+
+🔊 Garsumas ir stiprinimas
+• Dešinysis pelės mygtukas + ratukas: laikykite mygtuką virš grotuvo (taip pat per visą ekraną) ir sukite ratuką: aukštyn – garsiau, žemyn – tyliau.
+• Shift + ↑ / ↓: tas pats iš klaviatūros.
+• Slankiklis skirtuke „Bendra“ sustiprina garsą iki 300 % ir įsimena reikšmę esamai svetainei.
+
+⏩ Atsukimas
+• J / L: greitas atsukimas / persukimas nustatytu sekundžių skaičiumi.
+• < / > (kablelis / taškas): žingsnis po kadrą atgal ir pirmyn.
+• 0–9: peršokti į vaizdo įrašo % (0 = 0 %, 5 = 50 %, 9 = 90 %).
+• Laikykite nuspaudę ALT ir paspauskite skaičių, kad pradėtumėte vesti laiko kodą. Tada ALT galite atleisti.
+• Ctrl + Z: atšaukia peršokimą, jei paspaudžiama iškart po jo. Spartusis klavišas ir atšaukimo laikas keičiami skirtuke „Spartieji klavišai“.
+
+🔁 Fragmento kartojimas
+• Mygtukas skirtuke „Bendra“ arba klavišas G (galima pakeisti) atidaro skydelį vaizdo įrašo apatiniame kairiajame kampe.
+• Pradžia ir pabaiga nustatomos laiko kodais (1:23, 83, 1:02:03, leidžiamos sekundės dalys: 1:23.5) arba pele mažoje laiko juostoje: vilkite palei laiko juostą, kad pasirinktumėte fragmentą, arba perstumkite jo kraštus ir patį fragmentą.
+• Kol pažymėta „Kartoti fragmentą“, pasiekęs pabaigą vaizdo įrašas peršoka į fragmento pradžią. Mygtukas X uždaro skydelį ir sustabdo kartojimą.
+
+↩ Tęsti nuo ten, kur sustota
+• Plėtinys prisimena, kur sustojote žiūrėdami vaizdo įrašą. Kai atidarysite jį dar kartą, apačioje kairėje atsiras ženklelis „Tęsti“. Jis paslepiamas pats po nustatyto sekundžių skaičiaus arba mygtuku X.
+• Prisimenami tik ilgesni nei minutė vaizdo įrašai; tiesioginės transliacijos neprisimenamos.
+
+◀◀ Atgalinis grojimas (vaizdo įrašas atgal)
+• R arba langelis „Leisti vaizdo įrašą atvirkščiai“ skirtuke „Bendra“: vaizdo įrašas ir garsas leidžiami priešinga kryptimi jūsų greičiu. Paspaudus dar kartą atgalinis grojimas išjungiamas ir vaizdo įrašas toliau groja pirmyn.
+• Tai eksperimentas: naršyklė negali groti atgal, todėl vaizdo įrašas įrašomas trumpais gabalėliais ir leidžiamas atvirkščiai.
+
+🎨 Vaizdo filtrai
+• Shift + F įjungia ir išjungia filtrus (klavišą galima pakeisti). Suliejimas, ryškumas, kontrastas, pilkos spalvos tonai, atspalvis (pagal paletės spalvą), spalvų inversija, sodrumas, sepija ir apvertimas dedami vienas ant kito.
+• Nustatymus galima nustatyti visoms svetainėms arba atskirai vienai svetainei (mygtukas „+ Svetainė“). Svetainės savos reikšmės turi pirmenybę prieš bendrąsias. Juodajame sąraše esančioms svetainėms filtrai išjungiami langeliu.
+• Šablonai: išsaugokite dabartinius nustatymus, tada spustelėkite šabloną, kad pritaikytumėte jį pasirinktai apimčiai. Šablonus galima vilkti, pervadinti ir priskirti jiems piktogramą (emoji arba paveikslėlį).
+
+Pritaikykite sau
+• Skirtuke „Spartieji klavišai“ spustelėkite lauką, tada norimą klavišą (arba pelės mygtuką).
+• Pašalinti priskyrimą: spustelėkite lauką, tada paspauskite Esc (arba Delete / Backspace).
+• Keiskite ekrane rodomų ženkliukų spalvas, skaidrumą, šrifto dydį ir vietą.
+• TTF, OTF, WOFF arba WOFF2, iki 2 MB. Šriftas taikomas šiam meniu ir puslapyje rodomiems ženkleliams.
+• Juodasis sąrašas: išjunkite bet kurią atskirą funkciją bet kurioje svetainėje.
+• 💾 Atsarginė kopija: skirtuke „Bendra“ galite eksportuoti visus nustatymus į failą ir vėl juos įkelti. Importas pakeičia dabartinius nustatymus.
+• 180 kalbų
+• Sąraše yra paieška. Mygtukas „Paslėpti kai kurias kalbas“ pašalina nereikalingas kalbas iš pagrindinio sąrašo: jos perkeliamos į skirtuką „Paslėptos kalbos“, kur vis tiek galite jas perjungti arba grąžinti į pagrindinį sąrašą.
+
+Privatumas
+Overclock veikia visiškai jūsų naršyklėje. Jis nerenka, nesiunčia ir neparduoda jokių duomenų. Vienintelis naudojamas leidimas yra „storage“ nustatymams išsaugoti.
+
+Day_Fanton

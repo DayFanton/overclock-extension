@@ -1,0 +1,54 @@
+Kasi, sauti, mzunguko, kucheza nyuma na vichujio kwa video yoyote.
+
+Overclock inakupa udhibiti kamili wa video na sauti kwenye tovuti yoyote: YouTube, Facebook, Telegram Web, tovuti za anime na filamu, mitiririko ya moja kwa moja na kicheza kingine chochote cha HTML5.
+
+⚡ Kudhibiti kasi
+• Ctrl + Gurudumu la kipanya: kubadilisha kasi ya video chini ya kielekezi kwa upole.
+• Ctrl + Bofya la kushoto: kuweka upya kasi hadi thamani iliyo kwenye mipangilio (chaguomsingi 1.0x).
+• Ctrl + Shift + tarakimu: kuandika kasi yoyote moja kwa moja (kwa mfano 2.5x).
+• Kasi hukumbukwa kando kwa kila tovuti.
+
+🔊 Sauti na kuongeza sauti
+• Kitufe cha kulia cha kipanya + gurudumu: shikilia kitufe juu ya kicheza (pia katika hali ya skrini nzima) na zungusha gurudumu: juu ni sauti zaidi, chini ni sauti kidogo.
+• Shift + ↑ / ↓: sawa na hayo kwa kibodi.
+• Kitelezi kwenye kichupo cha «Jumla» huongeza sauti hadi 300% na hukumbuka thamani kwa tovuti ya sasa.
+
+⏩ Kusogeza
+• J / L: kusogeza haraka nyuma / mbele kwa sekunde zilizowekwa.
+• < / > (Koma / Nukta): kusogeza fremu kwa fremu nyuma na mbele.
+• 0-9: kuruka hadi % ya video (0 = 0%, 5 = 50%, 9 = 90%).
+• Shikilia ALT na ubonyeze tarakimu ili kuanza kuingiza msimbo wa muda. Kisha unaweza kuachilia ALT.
+• Ctrl + Z: kutendua kusogeza, ukibonyeza mara tu baada yake. Mchanganyiko wa vitufe na muda wa kutendua hubadilishwa kwenye kichupo cha «Vitufe».
+
+🔁 Kurudia kipande
+• Kitufe kwenye kichupo cha «Jumla» au kitufe G (kinaweza kubadilishwa) hufungua paneli chini kushoto mwa video.
+• Mwanzo na mwisho huwekwa kwa misimbo ya muda (1:23, 83, 1:02:03, pia kwa sehemu za kumi: 1:23.5) au kwa kipanya kwenye kipimo kidogo: buruta kwenye kipimo ili kuchagua kipande, au sogeza kingo zake na kipande chenyewe.
+• Tiki ya «Rudia kipande» ikiwa imewekwa, video hurudi mwanzoni mwa kipande inapofika mwisho wake. Alama ya kufunga hufunga paneli na kusimamisha kurudia.
+
+↩ Kurudi mahali ulipoishia
+• Kiendelezi hukumbuka mahali ulipoacha video. Ukiifungua tena, lebo ya «Rudi» itaonekana chini kushoto. Hujificha yenyewe baada ya sekunde zilizowekwa au kwa alama ya kufunga.
+• Video zinazozidi dakika moja pekee ndizo hukumbukwa; matangazo ya moja kwa moja hayakumbukwi.
+
+◀◀ Kinyume (video nyuma)
+• R au tiki ya «Cheza video nyuma» kwenye kichupo cha «Jumla»: video na sauti hucheza kwa mwelekeo kinyume kwa kasi yako. Kubonyeza tena huzima kinyume, na video inaendelea kucheza mbele.
+• Huu ni jaribio: kivinjari hakiwezi kucheza nyuma, kwa hivyo video hurekodiwa kwa vipande vifupi na kuchezwa kinyume.
+
+🎨 Vichujio vya video
+• Shift + F huwasha na kuzima vichujio (kitufe kinaweza kubadilishwa). Ukungu, mwangaza, utofautishaji, rangi za kijivu, kivuli (kwa rangi kutoka kwenye paleti), kugeuza rangi, ujazo wa rangi, sepia na kuakisi huwekwa kimoja juu ya kingine.
+• Mipangilio inaweza kuwekwa kwa tovuti zote au kwa tovuti moja (kitufe cha «+ Tovuti»).
+• Violezo: hifadhi mipangilio ya sasa, kisha bonyeza kiolezo ili kukitumia kwenye eneo lililochaguliwa. Violezo vinaweza kuburutwa, kubadilishwa jina na kubadilishwa ikoni (emoji au picha).
+
+Ibadilishe upendavyo
+• Kwenye kichupo cha «Vitufe» bofya sehemu kisha bonyeza kitufe unachotaka (au kitufe cha kipanya).
+• Kuondoa kitufe kilichowekwa: bofya sehemu kisha bonyeza Esc (au Delete / Backspace).
+• Badilisha rangi, uwazi, ukubwa wa fonti na nafasi ya alama zilizo kwenye skrini.
+• TTF, OTF, WOFF au WOFF2, hadi 2 MB. Fonti hutumika kwenye menyu hii na kwenye lebo zilizo kwenye ukurasa.
+• Orodha nyeusi: zima kipengele chochote kimoja kwenye tovuti yoyote.
+• 💾 Nakala rudufu: kwenye kichupo cha «Jumla» unaweza kuhamisha mipangilio yote kwa faili na kuileta tena. Kuleta hubadilisha mipangilio ya sasa.
+• 180 lugha
+• Orodha ina utafutaji. Kitufe cha «Ficha lugha fulani» huondoa lugha zisizohitajika kwenye orodha kuu: huhamia kwenye kichupo cha «Lugha zilizofichwa», ambapo bado unaweza kuzichagua au kuzirudisha kwenye orodha kuu.
+
+Faragha
+Overclock hufanya kazi kabisa ndani ya kivinjari chako. Haikusanyi, haitumi wala haiuzi data yoyote. Ruhusa pekee inayotumia ni “storage”, kuhifadhi mipangilio yako.
+
+Day_Fanton

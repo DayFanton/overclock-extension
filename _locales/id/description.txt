@@ -1,0 +1,54 @@
+Kecepatan, volume, pengulangan, putar mundur, dan filter untuk video apa pun.
+
+Overclock memberi Anda kendali penuh atas video dan audio di situs web mana pun: YouTube, TikTok, Telegram Web, situs anime dan film, siaran langsung, dan pemutar HTML5 lainnya.
+
+⚡ Kontrol kecepatan
+• Ctrl + Roda mouse: mengubah kecepatan video di bawah kursor secara halus.
+• Ctrl + klik kiri: reset kecepatan ke nilai dari pengaturan (default 1.0x).
+• Ctrl + Shift + angka: mengetik kecepatan apa pun langsung (misalnya 2.5x).
+• Kecepatan diingat terpisah untuk setiap situs.
+
+🔊 Volume dan penguatan
+• Klik kanan mouse + roda: tahan tombol di atas pemutar (termasuk dalam mode layar penuh) lalu putar roda: ke atas lebih keras, ke bawah lebih pelan.
+• Shift + ↑ / ↓: sama, dari keyboard.
+• Penggeser pada tab «Umum» menguatkan suara hingga 300% dan mengingat nilainya untuk situs saat ini.
+
+⏩ Pencarian
+• J / L: pencarian cepat mundur / maju sebanyak detik yang ditentukan.
+• < / > (Koma / Titik): pencarian per frame mundur dan maju.
+• 0-9: lompat ke persentase video (0 = 0%, 5 = 50%, 9 = 90%).
+• Tahan ALT dan tekan angka untuk memulai input timecode. Setelah itu ALT boleh dilepas.
+• Ctrl + Z: membatalkan pencarian jika ditekan segera setelahnya. Kombinasi tombol dan batas waktu pembatalan dapat diubah di tab «Pintasan».
+
+🔁 Ulangi potongan
+• Tombol di tab «Umum» atau tombol G (dapat diubah) membuka panel di kiri bawah video.
+• Awal dan akhir ditentukan dengan timecode (1:23, 83, 1:02:03, dapat dengan persepuluhan: 1:23.5) atau dengan mouse pada mini-skala: tarik skala untuk memilih potongan, atau geser tepinya dan potongannya sendiri.
+• Selama centang «Ulangi potongan» aktif, video kembali ke awal potongan setiap kali mencapai akhirnya. Tanda silang menutup panel dan menghentikan pengulangan.
+
+↩ Lanjutkan dari posisi berhenti
+• Ekstensi mengingat di mana Anda menghentikan video. Saat Anda membukanya lagi, label «Kembali» muncul di kiri bawah. Label itu hilang sendiri setelah jumlah detik tertentu atau dengan tanda silang.
+• Hanya video yang lebih dari satu menit yang diingat; siaran langsung tidak diingat.
+
+◀◀ Reverse (video mundur)
+• R atau centang «Putar video mundur» pada tab «Umum»: video dan suara berjalan mundur dengan kecepatan Anda. Menekan lagi mematikan reverse, dan video kembali berjalan maju.
+• Ini eksperimen: browser tidak bisa memutar video mundur, sehingga video direkam dalam potongan pendek dan diputar terbalik.
+
+🎨 Filter video
+• Shift + F mengaktifkan dan menonaktifkan filter (tombol dapat diubah). Blur, kecerahan, kontras, skala abu-abu, rona (sesuai warna dari palet), inversi, saturasi, sepia, dan refleksi saling menumpuk.
+• Pengaturan dapat diterapkan untuk semua situs atau khusus satu situs (tombol «+ Situs»).
+• Templat: simpan pengaturan saat ini, lalu klik templat untuk menerapkannya ke area yang dipilih. Templat dapat diseret, diganti namanya, dan diganti ikonnya (emoji atau gambar).
+
+Sesuaikan sesuka Anda
+• Pada tab «Pintasan», klik kolom lalu tekan tombol yang diinginkan (atau tombol mouse).
+• Hapus pintasan: klik kolom lalu tekan Esc (atau Delete / Backspace).
+• Ubah warna, opasitas, ukuran font, dan posisi indikator di layar.
+• TTF, OTF, WOFF, atau WOFF2, maksimal 2 MB. Font diterapkan ke menu ini dan ke label di halaman.
+• Daftar hitam: matikan fitur tertentu di situs mana pun.
+• 💾 Cadangan: pada tab «Umum» Anda dapat mengekspor semua pengaturan ke file dan memuatnya kembali. Impor menggantikan pengaturan saat ini.
+• 180 bahasa
+• Daftar memiliki kolom pencarian.
+
+Privasi
+Overclock bekerja sepenuhnya di browser Anda. Overclock tidak mengumpulkan, mengirim, atau menjual data apa pun. Satu-satunya izin yang digunakan adalah “storage”, untuk menyimpan pengaturan Anda.
+
+Day_Fanton

@@ -1,0 +1,54 @@
+Her video için hız, ses, döngü, geri oynatma ve filtreler.
+
+Overclock, herhangi bir web sitesinde video ve ses üzerinde tam kontrol sağlar: YouTube, Instagram, Telegram Web, anime ve film siteleri, yayınlar ve diğer tüm HTML5 oynatıcılar.
+
+⚡ Hız kontrolü
+• Ctrl + Fare tekerleği: imleç altındaki videonun hızını kademeli değiştirir.
+• Ctrl + sol tık: hızı ayarlardaki değere sıfırlar (varsayılan 1.0x).
+• Ctrl + Shift + rakamlar: istediğiniz hızı doğrudan yazın (örneğin 2.5x).
+• Hız her site için ayrı ayrı hatırlanır.
+
+🔊 Ses ve yükseltme
+• Sağ fare düğmesi + tekerlek: oynatıcının üzerindeki düğmeyi basılı tutun (tam ekranda da) ve tekerleği çevirin: yukarı daha yüksek, aşağı daha düşük.
+• Shift + ↑ / ↓: aynısı klavyeyle.
+• «Genel» sekmesindeki kaydırıcı sesi %300'e kadar yükseltir ve değeri geçerli site için hatırlar.
+
+⏩ Sarma
+• J / L: ayarlanan saniye kadar geri / ileri hızlı sarma.
+• < / > (Virgül / Nokta): kare kare geri ve ileri sarma.
+• 0-9: videonun %0 konumuna geçiş (0 = %0, 5 = %50, 9 = %90).
+• Zaman kodu girişini başlatmak için ALT tuşuna basılı tutup bir rakama basın. Bundan sonra ALT tuşunu bırakabilirsiniz.
+• Ctrl + Z: sarmadan hemen sonra basılırsa sarmayı geri alır. Kısayol ve geri alma süresi «Kısayollar» sekmesinde değiştirilebilir.
+
+🔁 Aralık tekrarı
+• «Genel» sekmesindeki düğme veya G tuşu (değiştirilebilir) videonun sol alt tarafında paneli açar.
+• Başlangıç ve bitiş zaman kodlarıyla (1:23, 83, 1:02:03, onda biri saniyeyle: 1:23.5) ya da fareyle mini çubukta belirlenir: çubukta sürükleyerek aralık seçin ya da kenarlarını ve aralığın kendisini kaydırın.
+• «Aralığı tekrarla» onay kutusu işaretli olduğu sürece video aralığın sonunda başa döner. Çarpı işareti paneli kapatır ve tekrarı durdurur.
+
+↩ Kaldığı yerden devam
+• Eklenti videoyu nerede durdurduğunuzu hatırlar. Videoyu tekrar açtığınızda sol altta «Geri dön» etiketi belirir. Etiket belirlenen saniye sonra kendiliğinden ya da çarpıyla kapanır.
+• Yalnızca bir dakikadan uzun videolar kaydedilir; canlı yayınlar kaydedilmez.
+
+◀◀ Ters oynatma (video geriye)
+• R veya «Genel» sekmesindeki «Videoyu geriye oynat» onay kutusu: video ve ses seçtiğiniz hızla geriye doğru oynar. Tekrar basınca ters oynatma kapanır ve video ileriye doğru devam eder.
+• Bu bir deneme özelliğidir: tarayıcı geriye oynatmayı desteklemediği için video kısa parçalar halinde kaydedilir ve tersten oynatılır.
+
+🎨 Video filtreleri
+• Shift + F filtreleri açıp kapatır (tuş değiştirilebilir). Bulanıklık, parlaklık, kontrast, gri tonlama, ton (paletten renk), renk tersleme, doygunluk, sepya ve yansıma birbirinin üzerine uygulanır.
+• Ayarlar tüm siteler için ya da yalnızca bir site için tanımlanabilir («+ Site» düğmesi).
+• Şablonlar: mevcut ayarları kaydedin, sonra şablona tıklayarak seçilen alana uygulayın. Şablonlar sürüklenebilir, yeniden adlandırılabilir ve simgesi (emoji veya resim) değiştirilebilir.
+
+Kendinize göre ayarlayın
+• «Kısayollar» sekmesinde alana tıklayın, sonra istediğiniz tuşa (veya fare düğmesine) basın.
+• Atamayı kaldırmak: alana tıklayıp Esc (veya Delete / Backspace) tuşuna basın.
+• Ekrandaki göstergelerin renklerini, saydamlığını, yazı tipi boyutunu ve konumunu değiştirin.
+• TTF, OTF, WOFF veya WOFF2, en fazla 2 MB. Yazı tipi bu menüye ve video üzerindeki etiketlere uygulanır.
+• Kara liste: istediğiniz tek bir özelliği istediğiniz sitede kapatın.
+• 💾 Yedekleme: «Genel» sekmesinde tüm ayarları dosyaya aktarabilir ve geri yükleyebilirsiniz. İçe aktarma mevcut ayarların yerini alır.
+• 180 dil
+• Listede arama vardır. «Bazı dilleri gizle» düğmesi gereksiz dilleri genel listeden kaldırır: bunlar «Gizli diller» sekmesine taşınır; oradan hâlâ geçiş yapabilir ya da genel listeye geri alabilirsiniz.
+
+Gizlilik
+Overclock tamamen tarayıcınızda çalışır. Hiçbir veri toplamaz, göndermez veya satmaz. Kullandığı tek izin, ayarlarınızı kaydetmek için “storage” iznidir.
+
+Day_Fanton

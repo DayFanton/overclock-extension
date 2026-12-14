@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Kecepatan, volume, pengulangan, putar mundur, dan filter untuk video apa pun.",
+    "description": "Short description (max 132 characters)"
+  }
+}

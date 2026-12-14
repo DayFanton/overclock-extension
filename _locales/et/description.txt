@@ -1,0 +1,54 @@
+Kiirus, helitugevus, silmus, tagurpidi esitus ja filtrid igale videole.
+
+Overclock annab täieliku kontrolli video ja heli üle mis tahes veebilehel: YouTube, Facebook, Telegram Web, anime- ja filmilehed, otseülekanded ja mis tahes muu HTML5-pleier.
+
+⚡ Kiiruse juhtimine
+• Ctrl + hiirerull: muudab kursori all oleva video kiirust sujuvalt.
+• Ctrl + vasakklõps: lähtestab kiiruse seadetes määratud väärtusele (vaikimisi 1.0x).
+• Ctrl + Shift + numbrid: sisesta mis tahes kiirus otse (näiteks 2.5x).
+• Kiirust jäetakse meelde iga lehe jaoks eraldi.
+
+🔊 Helitugevus ja võimendus
+• Hiire parem nupp + rull: hoia nuppu mängija kohal (ka täisekraanil) ja keera rulli: üles on valjemini, alla vaiksemalt.
+• Shift + ↑ / ↓: sama klaviatuurilt.
+• Vahekaardi „Üldine“ liugur võimendab heli kuni 300%-ni ja jätab väärtuse praeguse saidi jaoks meelde.
+
+⏩ Kerimine
+• J / L: kiire tagasi- / edasikerimine määratud sekunditega.
+• < / > (koma / punkt): kaader-kaadri haaval samm tagasi ja edasi.
+• 0-9: hüppa video %-ni (0 = 0%, 5 = 50%, 9 = 90%).
+• Hoia all ALT ja vajuta numbrit, et alustada ajakoodi sisestamist. Pärast seda võid ALT-i lahti lasta.
+• Ctrl + Z: tühistab hüppe, kui vajutad kohe pärast seda. Kiirklahvi ja tühistamisaega saab muuta vahekaardil „Kiirklahvid“.
+
+🔁 Lõigu kordus
+• Vahekaardi „Üldine“ nupp või klahv G (saab muuta) avab video all vasakus nurgas paneeli.
+• Algus ja lõpp määratakse ajakoodidega (1:23, 83, 1:02:03, lubatud on kümnendikud: 1:23.5) või hiirega minitelgel: lohista mööda telge, et lõiku valida, või liiguta selle servi ja lõiku ennast.
+• Kuni „Korda lõiku“ on märgitud, hüppab video lõpuni jõudes tagasi lõigu algusse. Nupp X sulgeb paneeli ja peatab korduse.
+
+↩ Jätka pooleli jäänud kohast
+• Laiendus jätab meelde, kus sa video pooleli jätsid. Kui avad selle uuesti, ilmub all vasakul märk „Jätka“. See peidab end ise pärast määratud arvu sekundeid või nupuga X.
+• Meelde jäetakse ainult üle minuti pikkused videod; otseülekandeid meelde ei jäeta.
+
+◀◀ Tagurpidi (video tagurpidi)
+• R või märkeruut „Esita videot tagurpidi“ vahekaardil „Üldine“: video ja heli esitatakse vastupidises suunas sinu kiirusel. Uuesti vajutamine lülitab tagurpidi esituse välja ja video jätkab edasi.
+• See on katse: brauser ei oska tagurpidi esitada, seetõttu salvestatakse video lühikeste tükkidena ja esitatakse vastupidi.
+
+🎨 Videofiltrid
+• Shift + F lülitab filtrid sisse ja välja (klahvi saab muuta). Hägustus, heledus, kontrast, halltoonid, värvitoon (paleti värvi järgi), inverteerimine, küllastus, seepia ja peegeldus liituvad üksteisega.
+• Seadeid saab määrata kõigile saitidele või eraldi ühele saidile (nupp „+ Sait“). Saidi enda väärtused on üldistest tähtsamad. Musta nimekirja saitidel lülitatakse filtrid välja märkeruuduga.
+• Mallid: salvesta praegused seaded ja klõpsa seejärel mallil, et rakendada see valitud ulatusele. Malle saab lohistada, ümber nimetada ja neile ikooni (emoji või pilt) anda.
+
+Kohanda enda järgi
+• Vahekaardil „Kiirklahvid“ klõpsa väljal ja seejärel soovitud klahvil (või hiirenupul).
+• Seose eemaldamine: klõpsa väljal ja seejärel Esc (või Delete / Backspace).
+• Muuda ekraanil olevate märgiste värve, läbipaistvust, kirjasuurust ja asukohta.
+• TTF, OTF, WOFF või WOFF2, kuni 2 MB. Fonti rakendatakse sellele menüüle ja lehel olevatele märkidele.
+• Musta nimekiri: lülita mis tahes üksik funktsioon mis tahes lehel välja.
+• 💾 Varukoopia: vahekaardil „Üldine“ saad kõik seaded faili eksportida ja tagasi laadida. Import asendab praegused seaded.
+• 180 keelt
+• Loendis on otsing. Nupp „Peida mõned keeled“ eemaldab mittevajalikud keeled põhiloendist: need liiguvad vahekaardile „Peidetud keeled“, kus saad neile ikka üle minna või need põhiloendisse tagasi tuua.
+
+Privaatsus
+Overclock töötab täielikult sinu brauseris. See ei kogu, saada ega müü mingeid andmeid. Ainus kasutatav luba on „storage“ seadete salvestamiseks.
+
+Day_Fanton

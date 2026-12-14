@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Tốc độ, âm lượng, lặp đoạn, phát ngược và bộ lọc cho mọi video.",
+    "description": "Short description (max 132 characters)"
+  }
+}

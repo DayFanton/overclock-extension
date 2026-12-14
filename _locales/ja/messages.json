@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "あらゆる動画に、速度・音量・区間ループ・逆再生・フィルター。",
+    "description": "Short description (max 132 characters)"
+  }
+}

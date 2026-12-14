@@ -1,0 +1,54 @@
+Brzina, glasnoća, petlja, reprodukcija unatrag i filtri za svaki videozapis.
+
+Overclock vam daje potpunu kontrolu nad videom i zvukom na bilo kojoj stranici: YouTube, Facebook, Telegram Web, stranice s animeima i filmovima, streamovi i bilo koji drugi HTML5 player.
+
+⚡ Upravljanje brzinom
+• Ctrl + kotačić miša: glatko mijenja brzinu videa ispod pokazivača.
+• Ctrl + lijevi klik: vraća brzinu na vrijednost iz postavki (zadano 1.0x).
+• Ctrl + Shift + znamenke: unesite bilo koju brzinu izravno (na primjer 2.5x).
+• Brzina se pamti zasebno za svaku stranicu.
+
+🔊 Glasnoća i pojačanje
+• Desni gumb miša + kotačić: držite gumb iznad playera (i preko cijelog zaslona) i okrećite kotačić: gore je glasnije, dolje tiše.
+• Shift + ↑ / ↓: isto s tipkovnice.
+• Klizač na kartici „Općenito“ pojačava zvuk do 300 % i pamti vrijednost za trenutačno web-mjesto.
+
+⏩ Premotavanje
+• J / L: brzo premotavanje unatrag / unaprijed za zadani broj sekundi.
+• < / > (zarez / točka): pomak sličicu po sličicu unatrag i unaprijed.
+• 0-9: skok na zadani postotak videa (0 = 0 %, 5 = 50 %, 9 = 90 %).
+• Držite ALT i pritisnite znamenku da biste počeli unositi vremenski kod. Nakon toga možete otpustiti ALT.
+• Ctrl + Z: poništava skok ako ga pritisnete odmah nakon njega. Prečac i vrijeme za poništavanje mijenjaju se na kartici „Tipke“.
+
+🔁 Ponavljanje isječka
+• Gumb na kartici „Općenito“ ili tipka G (može se promijeniti) otvara ploču u donjem lijevom kutu videa.
+• Početak i kraj zadaju se vremenskim kodovima (1:23, 83, 1:02:03, dopuštene su desetinke: 1:23.5) ili mišem na malenoj vremenskoj crti: povlačenjem po crti odabirete isječak ili pomičete njegove rubove i sam isječak.
+• Dok je označeno „Ponavljaj isječak“, video se po dolasku do kraja isječka vraća na njegov početak. Križić zatvara ploču i zaustavlja ponavljanje.
+
+↩ Nastavak od mjesta gdje ste stali
+• Proširenje pamti gdje ste prestali gledati video. Kad ga ponovno otvorite, u donjem lijevom kutu pojavljuje se oznaka „Nastavi“. Nestaje sama nakon zadanog broja sekundi ili klikom na križić.
+• Pamte se samo videozapisi dulji od minute; izravni prijenosi ne pamte se.
+
+◀◀ Reprodukcija unatrag (video unatrag)
+• R ili potvrdni okvir „Reproduciraj video unatrag“ na kartici „Općenito“: video i zvuk idu u suprotnom smjeru vašom brzinom. Novi pritisak isključuje reprodukciju unatrag, a video nastavlja prema naprijed.
+• Ovo je eksperiment: preglednik ne zna reproducirati unatrag pa se video snima u kratkim komadima i reproducira obrnutim redoslijedom.
+
+🎨 Filtri videa
+• Shift + F uključuje i isključuje filtre (tipku je moguće promijeniti). Zamućenje, svjetlina, kontrast, nijanse sive, nijansa (prema boji iz palete), inverzija, zasićenost, sepija i zrcaljenje slažu se jedno na drugo.
+• Postavke se mogu zadati za sva web-mjesta ili zasebno za jedno web-mjesto (gumb „+ Web-mjesto“). Vlastite vrijednosti web-mjesta imaju prednost pred općima. Za web-mjesta s crne liste filtri se isključuju potvrdnim okvirom.
+• Predlošci: spremite trenutne postavke i kliknite predložak da biste ga primijenili na odabrano područje. Predloške je moguće povlačiti, preimenovati i mijenjati im ikonu (emoji ili slika).
+
+Prilagodite po svom
+• Na kartici „Tipke“ kliknite polje, a zatim željenu tipku (ili gumb miša).
+• Uklanjanje dodjele: kliknite polje i pritisnite Esc (ili Delete / Backspace).
+• Mijenjajte boje, prozirnost, veličinu fonta i položaj oznaka na ekranu.
+• TTF, OTF, WOFF ili WOFF2, do 2 MB. Font se koristi u ovom izborniku i na oznakama na stranici.
+• Crna lista: isključite bilo koju funkciju na bilo kojoj stranici.
+• 💾 Sigurnosna kopija: na kartici „Općenito“ sve postavke možete izvesti u datoteku i učitati ih natrag. Uvoz zamjenjuje trenutne postavke.
+• 180 jezika
+• Popis ima pretraživanje. Gumb „Sakrij pojedine jezike“ uklanja nepotrebne jezike s glavnog popisa: premještaju se na karticu „Skriveni jezici“, gdje se na njih još uvijek može prebaciti ili ih vratiti na glavni popis.
+
+Privatnost
+Overclock radi u potpunosti u vašem pregledniku. Ne prikuplja, ne šalje i ne prodaje nikakve podatke. Jedino dopuštenje koje koristi je „storage” za spremanje postavki.
+
+Day_Fanton

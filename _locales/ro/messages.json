@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Viteză, volum, buclă, redare inversă și filtre pentru orice videoclip.",
+    "description": "Short description (max 132 characters)"
+  }
+}

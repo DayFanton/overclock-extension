@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Overclock",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "किसी भी वीडियो के लिए गति, आवाज़, लूप, रिवर्स प्लेबैक और फ़िल्टर।",
+    "description": "Short description (max 132 characters)"
+  }
+}
